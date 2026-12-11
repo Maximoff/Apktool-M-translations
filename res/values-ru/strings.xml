@@ -814,6 +814,8 @@
 	<string name="rows_count_summary">Количество строк в имени файла и информации в списке файлов</string>
  	<string name="fix_quotes">Исправлять кавычки в переводчике</string>
 	<string name="fix_quotes_summary">Удалять кавычки, если вся строка полностью в кавычках</string>
+ 	<string name="folders_color">Цвет папок</string>
+	<string name="folders_color_summary">Выбор цвета папок в зависимости от темы</string>
 	<string name="shell_run">Запустить скрипт</string>
 	<string name="shell_run_root">Запустить скрипт с root-правами</string>
 	<string name="search_call">Найти вызовы</string>

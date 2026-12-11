@@ -835,6 +835,8 @@
 	<string name="rows_count_summary">Number of lines in the file name and information in the file list</string>
  	<string name="fix_quotes">Correct quotes in the translator</string>
 	<string name="fix_quotes_summary">Remove quotes if the entire string is completely in quotes</string>
+ 	<string name="folders_color">Folder color</string>
+	<string name="folders_color_summary">Select folder colors based on theme</string>
     <string name="shell_run">Run script</string>
 	<string name="shell_run_root">Run the script with root rights</string>
 	<string name="search_call">Find calls</string>
