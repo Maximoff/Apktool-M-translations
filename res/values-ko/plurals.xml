@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 	<plurals name="need_dex">
-		<item quantity="other">%1$d DEX 필요</item>
+		<item quantity="other">%1$d DEX가 필요합니다.</item>
 	</plurals>
 </resources>
