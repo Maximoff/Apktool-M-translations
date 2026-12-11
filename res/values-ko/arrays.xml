@@ -1,368 +1,368 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-<string-array name="smali_help_names">
-<item>레지스터</item>
-<item>리터럴 값</item>
-<item>기본 데이터 유형</item>
-</string-array>
-<string-array name="smali_help_values" formatted="false">
-<item>vA는 값 범위가 v0 - v15인 4비트 레지스터입니다.\nvAA는 값 범위가 v0 - v255인 8비트 레지스터입니다.\nvAAAA는 값 범위가 v0 - v65535인 16비트 레지스터입니다.</item>
-<item>0xF, 0xFF 등이 사용되며 리터럴 값을 나타냅니다. 레지스터와 마찬가지로 숫자 F는 값의 범위를 나타내는 데 사용됩니다. 예를 들면 다음과 같습니다.\n0xF 값의 범위는 [-0x8, 0x7]로 표현됩니다.\n0xFF 값의 범위는 [-0x80, 0x7F]로 표현됩니다.</item>
-<item>V - void, Z - boolean, B - byte\nC - char, S - short, I - int\nJ - long, F - float, D - double\nvoid: 반환 유형에만 사용할 수 있습니다.\nboolean: true 또는 false 값을 저장합니다.\nbyte: -128부터 127까지의 정수를 저장하며 1바이트를 차지합니다.\nshort: -32768부터 32767까지의 정수를 저장하며 2바이트를 차지합니다.\nint: -2147483648부터 2147483647까지의 정수를 저장하며 4바이트를 차지합니다.\nlong: -9223372036854775808부터 9223372036854775807까지의 정수를 저장하며 8바이트를 차지합니다.\ndouble: ±4.9×10⁻³²⁴ ~ ±1.7976931348623157×10³⁰⁸ 범위의 부동 소수점 숫자를 저장하며 8바이트를 차지합니다. 점(.)은 소수 리터럴에서 소수점 구분 기호로 사용됩니다.\nfloat: -3.4×10³⁸부터 3.4×10³⁸까지의 부동 소수점 숫자를 저장하며 4바이트를 차지합니다.\nchar: UTF-16 인코딩으로 단일 문자를 저장하며 2바이트를 차지하므로 저장되는 값의 범위는 0~65535입니다.</item>
-<item>아무 작업도 수행하지 않습니다.</item>
-<item>vB 레지스터의 값을 vA 레지스터로 이동합니다.</item>
-<item>vBBBB 레지스터의 값을 vAA 레지스터로 이동합니다.</item>
-<item>vBBBB 레지스터의 값을 vAAAA 레지스터로 이동합니다.</item>
-<item>레지스터 쌍(vB, vB+1)의 long/double 값을 레지스터 쌍(vA, vA+1)으로 이동합니다.</item>
-<item>레지스터 쌍(vBBBB, vBBBB+1)의 long/double 값을 레지스터 쌍(vAA, vAA+1)으로 이동합니다.</item>
-<item>레지스터 쌍(vBBBB, vBBBB+1)의 long/double 값을 레지스터 쌍(vAAAA, vAAAA+1)으로 이동합니다.</item>
-<item>vB 레지스터의 객체 참조를 vA 레지스터로 이동합니다.</item>
-<item>vBBBB 레지스터의 객체 참조를 vAA 레지스터로 이동합니다.</item>
-<item>vBBBB 레지스터의 객체 참조를 vAAAA 레지스터로 이동합니다.</item>
-<item>이전에 호출한 메서드의 반환 값을 vAA 레지스터로 이동합니다.</item>
-<item>이전에 호출한 메서드에서 반환된 long/double 값을 레지스터 쌍(vAA, vAA+1)으로 이동합니다.</item>
-<item>이전에 호출한 메서드에서 반환된 객체 참조를 vAA 레지스터로 이동합니다.</item>
-<item>메서드 호출(실행) 중 발생한 예외 객체에 대한 참조를 vAA 레지스터로 이동합니다.</item>
-<item>반환값 없이 메서드를 종료하고 반환합니다.</item>
-<item>vAA 레지스터의 값을 반환하고 메서드를 종료합니다.</item>
-<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 반환하고 메서드를 종료합니다.</item>
-<item>vAA 레지스터의 객체 참조 값을 반환하고 메서드를 종료합니다.</item>
-<item>vA 레지스터에 4비트 상수를 저장합니다.</item>
-<item>vAA 레지스터에 16비트 상수를 저장합니다.</item>
-<item>vAA 레지스터에 정수 상수를 저장합니다.</item>
-<item>vAA 레지스터의 상위 16비트에 상수를 저장합니다. 부동 소수점(float) 값을 초기화하는 데 사용됩니다.</item>
-<item>16비트 정수 상수를 레지스터 쌍(vAA, vAA+1)에 저장하여 정수 상수를 long 상수로 확장합니다.</item>
-<item>32비트 정수 상수를 레지스터 쌍(vAA, vAA+1)에 저장하여 정수 상수를 long 상수로 확장합니다.</item>
-<item>64비트 상수를 레지스터 쌍(vAA, vAA+1)에 저장합니다.</item>
-<item>16비트 상수를 레지스터 쌍(vAA, vAA+1)의 상위 16비트에 저장합니다. double(부동 소수점) 값을 초기화하는 데 사용됩니다.</item>
-<item>vAA 레지스터에 지정된 문자열에 대한 참조를 저장합니다.</item>
-<item>vAA 레지스터에 지정된 문자열에 대한 참조를 저장합니다.</item>
-<item>string_id로 식별된 문자열 상수에 대한 참조를 vAA 레지스터에 저장합니다.</item>
-<item>vAA 레지스터가 참조하는 객체의 모니터(동기화 락)를 획득합니다.</item>
-<item>vAA 레지스터가 참조하는 객체의 모니터(동기화 락)를 해제합니다.</item>
-<item>vAA 레지스터에 포함된 객체 참조를 type_id로 식별된 클래스로 캐스팅할 수 있는지 확인합니다. 캐스팅할 수 없으면 ClassCastException을 발생시키고, 가능하면 실행을 계속합니다.</item>
-<item>vB 레지스터의 내용이 type_id로 식별되는 클래스의 인스턴스인지 확인합니다. 해당하면 레지스터 vA를 1(0이 아닌 값)로 설정하고, 아니면 0으로 설정합니다.\nvA = (vB instanceof 유형) ? 1 : 0</item>
-<item>vB 레지스터가 참조하는 배열의 요소 개수를 구하여 vA 레지스터에 저장합니다.\nvA = vB.length</item>
-<item>지정한 유형의 새 인스턴스를 생성하고 생성된 인스턴스에 대한 참조를 vAA 레지스터에 저장합니다.</item>
-<item>레지스터 vB 크기의 type_id 유형 새 배열을 생성하고 배열에 대한 참조를 레지스터 vA에 저장합니다.</item>
-<item>type_id 유형의 새 데이터 배열을 생성하고 매개변수로 채웁니다(long/double 배열은 불가, 참조 유형은 허용). 새로 생성된 배열에 대한 참조는 이 명령어 바로 뒤에 오는 move-result-object 명령어를 통해 얻을 수 있습니다.</item>
-<item>type_id 유형의 새 데이터 배열을 생성하고 가변 범위 매개변수로 채웁니다(long/double 배열은 불가, 참조 유형은 허용). 새로 생성된 배열에 대한 참조는 이 명령어 바로 뒤에 오는 move-result-object 명령어를 통해 얻을 수 있습니다.</item>
-<item>vAA 레지스터가 참조하는 배열을 정적 데이터로 채웁니다. 데이터 위치는 현재 명령어의 위치와 오프셋의 합입니다.</item>
-<item>예외 객체를 발생시킵니다. vAA 레지스터에는 예외 객체에 대한 참조가 들어 있습니다.</item>
-<item>8비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
-<item>16비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
-<item>32비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
-<item>조건 상수가 연속적일 때 switch 문을 구현합니다. 명령어는 인덱스 테이블을 사용하며, 특정 case의 명령어 오프셋은 vAA 인덱스로 결정됩니다. vAA 인덱스가 테이블 범위를 벗어나면 다음 명령어로 실행을 계속합니다(default).</item>
-<item>조건 상수가 불연속적(희소 테이블)일 때 switch 문을 구현합니다. 이 명령어는 각 상수에 대한 오프셋을 지정하는 테이블을 사용하며, 일치하는 항목이 없으면 다음 명령어를 실행합니다(default).</item>
-<item>vBB와 vCC의 float(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 -1).\nvAA = (vBB > vCC) ? 1 : ((vBB == vCC) ? 0 : -1)</item>
-<item>vBB와 vCC의 float(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 1).\nvAA = (vBB > vCC) ? 1 : ((vBB == vCC) ? 0 : -1)</item>
-<item>vBB와 vCC의 double(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 -1).\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
-<item>vBB와 vCC의 double(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 1).\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
-<item>vBB와 vCC의 long(정수) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다.\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
-<item>vA == vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(eq는 Equal의 약어입니다.)</item>
-<item>vA != vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(ne는 Not Equal의 약어입니다.)</item>
-<item>vA < vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(lt는 Less Than의 약어입니다.)</item>
-<item>vA <= vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(le는 Less Than or Equal의 약어입니다.)</item>
-<item>vA > vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(gt는 Greater Than의 약어입니다.)</item>
-<item>vA >= vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(ge는 Greater Than or Equal의 약어입니다.)</item>
-<item>vAA == 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(eqz는 Equal to Zero의 약어입니다.)</item>
-<item>vAA != 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(nez는 Not Equal to Zero의 약어입니다.)</item>
-<item>vAA < 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(ltz는 Less Than Zero의 약어입니다.)</item>
-<item>vAA <= 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(lez는 Less Than or Equal to Zero의 약어입니다.)</item>
-<item>vAA > 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(gtz는 Greater Than Zero의 약어입니다.)</item>
-<item>vAA >= 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(gez는 Greater Than or Equal to Zero의 약어입니다.)</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 int 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 double/long 값을 읽어 레지스터 쌍(vAA, vAA+1)에 저장합니다.\n(vAA, vAA+1) = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 객체 참조를 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 boolean 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 byte(정수) 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 char 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vBB가 참조하는 배열에서 vCC 인덱스의 short(정수) 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
-<item>vAA의 int 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = (vAA, vAA+1)</item>
-<item>vAA의 객체 참조를 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>vAA의 boolean 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>vAA의 byte(정수) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>vAA의 char(문자) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>vAA의 short(정수) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
-<item>인스턴스 필드에서 int 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>인스턴스 필드에서 double/long 값을 읽어 레지스터 쌍(vA, vA+1)에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\n(vA, vA+1) = vB.필드</item>
-<item>인스턴스 필드에서 객체 참조를 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>인스턴스 필드에서 boolean 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>인스턴스 필드에서 byte(정수) 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>인스턴스 필드에서 char 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>인스턴스 필드에서 short(정수) 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
-<item>vA 레지스터의 int 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>레지스터 쌍(vA, vA+1)의 double/long 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = (vA, vA+1)</item>
-<item>vA 레지스터의 객체 참조를 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>vA 레지스터의 boolean 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>vA 레지스터의 byte(정수) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>vA 레지스터의 char(문자) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>vA 레지스터의 short(정수) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
-<item>정적 필드에서 int 값을 읽어 vAA 레지스터에 저장합니다.</item>
-<item>정적 필드에서 double/long 값을 읽어 레지스터 쌍(vAA, vAA+1)에 저장합니다.</item>
-<item>정적 필드에서 객체 참조를 읽어 vAA 레지스터에 저장합니다.</item>
-<item>정적 필드에서 boolean 값을 읽어 vAA 레지스터에 저장합니다.</item>
-<item>정적 필드에서 byte(정수) 값을 읽어 vAA 레지스터에 저장합니다.</item>
-<item>정적 필드에서 char 값을 읽어 vAA 레지스터에 저장합니다.</item>
-<item>정적 필드에서 short(정수) 값을 읽어 vAA 레지스터에 저장합니다.</item>
-<item>vAA 레지스터의 int 값을 정적 필드에 저장합니다.</item>
-<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 정적 필드에 저장합니다.</item>
-<item>vAA 레지스터의 객체 참조를 정적 필드에 저장합니다.</item>
-<item>vAA 레지스터의 boolean 값을 정적 필드에 저장합니다.</item>
-<item>vAA 레지스터의 byte(정수) 값을 정적 필드에 저장합니다.</item>
-<item>vAA 레지스터의 char 값을 정적 필드에 저장합니다.</item>
-<item>vAA 레지스터의 short(정수) 값을 정적 필드에 저장합니다.</item>
-<item>매개변수를 전달하여 가상 메서드를 호출(실행)합니다. 매개변수는 중괄호 안에 나열되며, 첫 번째 매개변수에는 호출된 메서드가 속한 인스턴스에 대한 참조가 포함되고 나머지 매개변수는 메서드에 전달됩니다.</item>
-<item>상위 클래스에서 직접 가상 메서드를 호출(실행)합니다.</item>
-<item>가상 메서드 디스패치 없이 직접 메서드(private, 생성자 등)를 호출(실행)합니다.</item>
-<item>매개변수를 전달하여 정적 메서드를 호출(실행)합니다. 매개변수는 중괄호 안에 나열되며, 호출된 메서드가 속한 클래스는 중괄호 뒤에 표시됩니다.</item>
-<item>매개변수를 전달하여 인터페이스 메서드를 호출(실행)합니다.</item>
-<item>매개변수를 전달하여 가상 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
-<item>상위 클래스에서 직접 가상 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
-<item>가상 메서드 디스패치 없이 직접 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
-<item>매개변수를 전달하여 정적 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
-<item>매개변수를 전달하여 인터페이스 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
-<item>int 유형의 값에 대해 부호를 반전(vA = -vB)합니다.</item>
-<item>int 유형의 값에 대해 비트 NOT(vA = ~vB)을 계산합니다.\nvA = ~vB</item>
-<item>long(정수) 유형의 값에 대해 부호를 반전((vA, vA+1) = -(vB, vB+1))합니다.</item>
-<item>long(정수) 유형의 값에 대해 비트 NOT((vA, vA+1) = ~(vB, vB+1))을 계산합니다.</item>
-<item>float(부동 소수점) 값에 대해 부호를 반전(vA = -vB)합니다.</item>
-<item>double(부동 소수점) 값에 대해 부호를 반전((vA, vA+1) = -(vB, vB+1))합니다.</item>
-<item>vB의 int 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) vB</item>
-<item>vB의 int 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) vB</item>
-<item>vB의 int 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) vB</item>
-<item>레지스터 쌍(vB, vB+1)의 long 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) (vB, vB+1)</item>
-<item>레지스터 쌍(vB, vB+1)의 long 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) (vB, vB+1)</item>
-<item>레지스터 쌍(vB, vB+1)의 long 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) (vB, vB+1)</item>
-<item>vB의 float 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) vB</item>
-<item>vB의 float 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) vB</item>
-<item>vB의 float 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) vB</item>
-<item>레지스터 쌍(vB, vB+1)의 double 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) (vB, vB+1)</item>
-<item>레지스터 쌍(vB, vB+1)의 double 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) (vB, vB+1)</item>
-<item>레지스터 쌍(vB, vB+1)의 double 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) (vB, vB+1)</item>
-<item>vB의 int 값을 byte로 변환하여 vA 레지스터에 저장합니다.\nvA = (byte) vB</item>
-<item>vB의 int 값을 char로 변환하여 vA 레지스터에 저장합니다.\nvA = (char) vB</item>
-<item>vB의 int 값을 short로 변환하여 vA 레지스터에 저장합니다.\nvA = (short) vB</item>
-<item>vBB + vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB + vCC</item>
-<item>vBB - vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB - vCC</item>
-<item>vBB * vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB * vCC</item>
-<item>vBB / vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB / vCC</item>
-<item>vBB % vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB % vCC</item>
-<item>vBB & vCC(비트 AND)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB & vCC</item>
-<item>vBB | vCC(비트 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB | vCC</item>
-<item>vBB ^ vCC(배타적 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB ^ vCC</item>
-<item>vBB를 vCC에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB << vCC</item>
-<item>vBB를 vCC에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >> vCC</item>
-<item>vBB를 vCC에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >>> vCC</item>
-<item>(vBB, vBB+1) + (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) + (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) - (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) - (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) * (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) * (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) / (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) / (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) % (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) % (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) & (vCC, vCC+1)(비트 AND)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) & (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) | (vCC, vCC+1)(비트 OR)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) | (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) ^ (vCC, vCC+1)(배타적 OR)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) ^ (vCC, vCC+1)</item>
-<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) << vCC</item>
-<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) >> vCC</item>
-<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) >>> vCC</item>
-<item>vBB + vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB + vCC</item>
-<item>vBB - vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB - vCC</item>
-<item>vBB * vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB * vCC</item>
-<item>vBB / vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB / vCC</item>
-<item>vBB % vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB % vCC</item>
-<item>(vBB, vBB+1) + (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) + (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) - (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) - (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) * (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) * (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) / (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) / (vCC, vCC+1)</item>
-<item>(vBB, vBB+1) % (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) % (vCC, vCC+1)</item>
-<item>vA + vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA + vB</item>
-<item>vA - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA - vB</item>
-<item>vA * vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA * vB</item>
-<item>vA / vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA / vB</item>
-<item>vA % vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA % vB</item>
-<item>vA & vB(비트 AND)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA & vB</item>
-<item>vA | vB(비트 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA | vB</item>
-<item>vA ^ vB(배타적 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA ^ vB</item>
-<item>vA를 vB에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA << vB</item>
-<item>vA를 vB에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA >> vB</item>
-<item>vA를 vB에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA >>> vB</item>
-<item>(vA, vA+1) + (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) + (vB, vB+1)</item>
-<item>(vA, vA+1) - (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) - (vB, vB+1)</item>
-<item>(vA, vA+1) * (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) * (vB, vB+1)</item>
-<item>(vA, vA+1) / (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) / (vB, vB+1)</item>
-<item>(vA, vA+1) % (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) % (vB, vB+1)</item>
-<item>(vA, vA+1) & (vB, vB+1)(비트 AND)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) & (vB, vB+1)</item>
-<item>(vA, vA+1) | (vB, vB+1)(비트 OR)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) | (vB, vB+1)</item>
-<item>(vA, vA+1) ^ (vB, vB+1)(배타적 OR)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) ^ (vB, vB+1)</item>
-<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) << vB</item>
-<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) >> vB</item>
-<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) >>> vB</item>
-<item>vA + vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA + vB</item>
-<item>vA - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA - vB</item>
-<item>vA * vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA * vB</item>
-<item>vA / vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA / vB</item>
-<item>vA % vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA % vB</item>
-<item>(vA, vA+1) + (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) + (vB, vB+1)</item>
-<item>(vA, vA+1) - (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) - (vB, vB+1)</item>
-<item>(vA, vA+1) * (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) * (vB, vB+1)</item>
-<item>(vA, vA+1) / (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) / (vB, vB+1)</item>
-<item>(vA, vA+1) % (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) % (vB, vB+1)</item>
-<item>vB + 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB + 0xFFFF</item>
-<item>0xFFFF - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = 0xFFFF - vB</item>
-<item>vB * 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB * 0xFFFF</item>
-<item>vB / 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB / 0xFFFF</item>
-<item>vB % 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB % 0xFFFF</item>
-<item>vB & 0xFFFF(비트 AND)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB & 0xFFFF</item>
-<item>vB | 0xFFFF(비트 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB | 0xFFFF</item>
-<item>vB ^ 0xFFFF(배타적 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB ^ 0xFFFF</item>
-<item>vBB + 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB + 0xFF</item>
-<item>0xFF - vBB를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = 0xFF - vBB</item>
-<item>vBB * 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB * 0xFF</item>
-<item>vBB / 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB / 0xFF</item>
-<item>vBB % 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB % 0xFF</item>
-<item>vBB & 0xFF(비트 AND)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB & 0xFF</item>
-<item>vBB | 0xFF(비트 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB | 0xFF</item>
-<item>vBB ^ 0xFF(배타적 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB ^ 0xFF</item>
-<item>vBB를 0xFF에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB << 0xFF</item>
-<item>vBB를 0xFF에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >> 0xFF</item>
-<item>vBB를 0xFF에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >>> 0xFF</item>
-<item>매개변수를 전달하여 다형성 시그니처 메서드를 호출(실행)합니다. Dex 버전 038부터 지원됩니다.</item>
-<item>매개변수를 전달하여 다형성 시그니처 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다. Dex 버전 038부터 지원됩니다.</item>
-<item>매개변수를 전달하여 호출 사이트(invoke-custom)를 실행합니다. Dex 버전 038부터 지원됩니다.</item>
-<item>매개변수를 전달하여 호출 사이트(invoke-custom)를 실행하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다. Dex 버전 038부터 지원됩니다.</item>
-<item>vAA 레지스터에 메서드 핸들(MethodHandle)에 대한 참조를 저장합니다. Dex 버전 039부터 지원됩니다.</item>
-<item>vAA 레지스터에 메서드 프로토타입(MethodType)에 대한 참조를 저장합니다. Dex 버전 039부터 지원됩니다.</item>
-</string-array>
-<string-array name="years_or_days">
-<item>년</item>
-<item>일</item>
-</string-array>
-<string-array name="store_type">
-<item>내장</item>
-<item>사용자 지정</item>
-</string-array>
-<string-array name="jadx_sets">
-<item>대체 모드</item>
-<item>난독화 해제</item>
-<item>유니코드 이스케이프</item>
-<item>일관되지 않은 코드 표시</item>
-</string-array>
-<string-array name="copy_variants">
-<item>이름 바꾸기</item>
-<item>파일 이름만 변경</item>
-<item>바꾸기</item>
-<item>건너뛰기</item>
-</string-array>
-<string-array name="menu_pos">
-<item>왼쪽</item>
-<item>오른쪽</item>
-</string-array>
-<string-array name="checksum_names">
-<item>모두 대문자</item>
-<item>콜론으로 구분</item>
-</string-array>
-<string-array name="refresh_res">
-<item>새 리소스 추가 (파일만 해당)</item>
-<item>누락된 리소스 삭제</item>
-</string-array>
-<string-array name="sort">
-<item>이름</item>
-<item>이름 역순</item>
-<item>유형</item>
-<item>유형 역순</item>
-<item>크기</item>
-<item>크기 역순</item>
-<item>시간</item>
-<item>시간 역순</item>
-</string-array>
-<string-array name="color_var">
-<item>HEX 색상</item>
-<item>Smali 코드</item>
-<item>A,R,G,B</item>
-</string-array>
-<string-array name="format">
-<item>@string/jks</item>
-<item>@string/pkcs12</item>
-<item>@string/bks</item>
-<item>@string/pk8</item>
-</string-array>
-<string-array name="resDecodeMode">
-<item>디컴파일 안 함</item>
-<item>주 디렉터리로 디컴파일</item>
-<item>별도의 디렉터리로 디컴파일</item>
-<item>패키지 병합 (실험적)</item>
-</string-array>
-<string-array name="converter_items">
-<item>텍스트 <-> Base64</item>
-<item>텍스트 <-> Unicode</item>
-<item>텍스트 <-> URL 인코딩</item>
-<item>텍스트 <-> MD5</item>
-<item>텍스트 <-> SHA-1</item>
-<item>텍스트 <-> SHA-224</item>
-<item>텍스트 <-> SHA-256</item>
-<item>텍스트 <-> SHA-384</item>
-<item>텍스트 <-> SHA-512</item>
-<item>텍스트 <-> 배열 (UTF-8)</item>
-<item>텍스트 <-> 배열 (UTF-16)</item>
-<item>텍스트 <-> 배열 (UTF-16LE)</item>
-<item>텍스트 <-> 배열 (UTF-16BE)</item>
-<item>텍스트 <-> 배열 (US-ASCII)</item>
-<item>텍스트 <-> 배열 (ISO-8859-1)</item>
-<item>텍스트 <-> 배열 (CP1251)</item>
-<item>10진수 <-> 2진수</item>
-<item>10진수 <-> 8진수</item>
-<item>10진수 <-> 16진수</item>
-<item>10진수 <-> 16진수 (0x0)</item>
-<item>10진수 <-> 16진수 (0x00000000)</item>
-<item>부동 소수점 <-> 2진수</item>
-<item>부동 소수점 <-> 8진수</item>
-<item>부동 소수점 <-> 16진수</item>
-<item>부동 소수점 <-> 16진수 (0x0)</item>
-<item>부동 소수점 <-> 16진수 (0x00000000)</item>
-<item>색상 <-> Smali</item>
-<item>색상 <-> 10진수</item>
-<item>색상 <-> A,R,G,B</item>
-<item>날짜 <-> 밀리초</item>
-<item>날짜 <-> 16진수</item>
-</string-array>
-<string-array name="installLocation">
-<item>설정 안 함</item>
-<item>자동</item>
-<item>내부 전용</item>
-<item>외부 우선</item>
-</string-array>
-<string-array name="xml_format_variants">
-<item>기본값</item>
-<item>Apktool</item>
-<item>Android Studio</item>
-<item>간단한 형식</item>
-</string-array>
-<string-array name="orientation_variants">
-<item>기본값</item>
-<item>가로</item>
-<item>세로</item>
-</string-array>
-<string-array name="auto_save_variants">
-<item>끄기</item>
-<item>15초</item>
-<item>30초</item>
-<item>1분</item>
-<item>5분</item>
-</string-array>
-<string-array name="to_vector_values">
-<item>조정된 이미지 (낮은 품질)</item>
-<item>고품질 이미지 (큰 크기)</item>
-<item>SVG로 변환</item>
-</string-array>
-<string-array name="backup_values">
-<item>설정</item>
-<item>북마크</item>
-<item>검색/바꾸기 기록</item>
-<item>사전</item>
-</string-array>
-<string-array name="editor_themes">
-<item>기본값</item>
-<item>새 테마</item>
-</string-array>
+	<string-array name="smali_help_names">
+		<item>레지스터</item>
+		<item>리터럴 값</item>
+		<item>기본 데이터 유형</item>
+	</string-array>
+	<string-array name="smali_help_values" formatted="false">
+		<item>vA는 값 범위가 v0 - v15인 4비트 레지스터입니다.\nvAA는 값 범위가 v0 - v255인 8비트 레지스터입니다.\nvAAAA는 값 범위가 v0 - v65535인 16비트 레지스터입니다.</item>
+		<item>0xF, 0xFF 등이 사용되며 리터럴 값을 나타냅니다. 레지스터와 마찬가지로 숫자 F는 값의 범위를 나타내는 데 사용됩니다. 예를 들면 다음과 같습니다.\n0xF 값의 범위는 [-0x8, 0x7]로 표현됩니다.\n0xFF 값의 범위는 [-0x80, 0x7F]로 표현됩니다.</item>
+		<item>V - void, Z - boolean, B - byte\nC - char, S - short, I - int\nJ - long, F - float, D - double\nvoid: 반환 유형에만 사용할 수 있습니다.\nboolean: true 또는 false 값을 저장합니다.\nbyte: -128부터 127까지의 정수를 저장하며 1바이트를 차지합니다.\nshort: -32768부터 32767까지의 정수를 저장하며 2바이트를 차지합니다.\nint: -2147483648부터 2147483647까지의 정수를 저장하며 4바이트를 차지합니다.\nlong: -9223372036854775808부터 9223372036854775807까지의 정수를 저장하며 8바이트를 차지합니다.\ndouble: ±4.9×10⁻³²⁴ ~ ±1.7976931348623157×10³⁰⁸ 범위의 부동 소수점 숫자를 저장하며 8바이트를 차지합니다. 점(.)은 소수 리터럴에서 소수점 구분 기호로 사용됩니다.\nfloat: -3.4×10³⁸부터 3.4×10³⁸까지의 부동 소수점 숫자를 저장하며 4바이트를 차지합니다.\nchar: UTF-16 인코딩으로 단일 문자를 저장하며 2바이트를 차지하므로 저장되는 값의 범위는 0~65535입니다.</item>
+		<item>아무 작업도 수행하지 않습니다.</item>
+		<item>vB 레지스터의 값을 vA 레지스터로 이동합니다.</item>
+		<item>vBBBB 레지스터의 값을 vAA 레지스터로 이동합니다.</item>
+		<item>vBBBB 레지스터의 값을 vAAAA 레지스터로 이동합니다.</item>
+		<item>레지스터 쌍(vB, vB+1)의 long/double 값을 레지스터 쌍(vA, vA+1)으로 이동합니다.</item>
+		<item>레지스터 쌍(vBBBB, vBBBB+1)의 long/double 값을 레지스터 쌍(vAA, vAA+1)으로 이동합니다.</item>
+		<item>레지스터 쌍(vBBBB, vBBBB+1)의 long/double 값을 레지스터 쌍(vAAAA, vAAAA+1)으로 이동합니다.</item>
+		<item>vB 레지스터의 객체 참조를 vA 레지스터로 이동합니다.</item>
+		<item>vBBBB 레지스터의 객체 참조를 vAA 레지스터로 이동합니다.</item>
+		<item>vBBBB 레지스터의 객체 참조를 vAAAA 레지스터로 이동합니다.</item>
+		<item>이전에 호출한 메서드의 반환 값을 vAA 레지스터로 이동합니다.</item>
+		<item>이전에 호출한 메서드에서 반환된 long/double 값을 레지스터 쌍(vAA, vAA+1)으로 이동합니다.</item>
+		<item>이전에 호출한 메서드에서 반환된 객체 참조를 vAA 레지스터로 이동합니다.</item>
+		<item>메서드 호출(실행) 중 발생한 예외 객체에 대한 참조를 vAA 레지스터로 이동합니다.</item>
+		<item>반환값 없이 메서드를 종료하고 반환합니다.</item>
+		<item>vAA 레지스터의 값을 반환하고 메서드를 종료합니다.</item>
+		<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 반환하고 메서드를 종료합니다.</item>
+		<item>vAA 레지스터의 객체 참조 값을 반환하고 메서드를 종료합니다.</item>
+		<item>vA 레지스터에 4비트 상수를 저장합니다.</item>
+		<item>vAA 레지스터에 16비트 상수를 저장합니다.</item>
+		<item>vAA 레지스터에 정수 상수를 저장합니다.</item>
+		<item>vAA 레지스터의 상위 16비트에 상수를 저장합니다. 부동 소수점(float) 값을 초기화하는 데 사용됩니다.</item>
+		<item>16비트 정수 상수를 레지스터 쌍(vAA, vAA+1)에 저장하여 정수 상수를 long 상수로 확장합니다.</item>
+		<item>32비트 정수 상수를 레지스터 쌍(vAA, vAA+1)에 저장하여 정수 상수를 long 상수로 확장합니다.</item>
+		<item>64비트 상수를 레지스터 쌍(vAA, vAA+1)에 저장합니다.</item>
+		<item>16비트 상수를 레지스터 쌍(vAA, vAA+1)의 상위 16비트에 저장합니다. double(부동 소수점) 값을 초기화하는 데 사용됩니다.</item>
+		<item>vAA 레지스터에 지정된 문자열에 대한 참조를 저장합니다.</item>
+		<item>vAA 레지스터에 지정된 문자열에 대한 참조를 저장합니다.</item>
+		<item>string_id로 식별된 문자열 상수에 대한 참조를 vAA 레지스터에 저장합니다.</item>
+		<item>vAA 레지스터가 참조하는 객체의 모니터(동기화 락)를 획득합니다.</item>
+		<item>vAA 레지스터가 참조하는 객체의 모니터(동기화 락)를 해제합니다.</item>
+		<item>vAA 레지스터에 포함된 객체 참조를 type_id로 식별된 클래스로 캐스팅할 수 있는지 확인합니다. 캐스팅할 수 없으면 ClassCastException을 발생시키고, 가능하면 실행을 계속합니다.</item>
+		<item>vB 레지스터의 내용이 type_id로 식별되는 클래스의 인스턴스인지 확인합니다. 해당하면 레지스터 vA를 1(0이 아닌 값)로 설정하고, 아니면 0으로 설정합니다.\nvA = (vB instanceof 유형) ? 1 : 0</item>
+		<item>vB 레지스터가 참조하는 배열의 요소 개수를 구하여 vA 레지스터에 저장합니다.\nvA = vB.length</item>
+		<item>지정한 유형의 새 인스턴스를 생성하고 생성된 인스턴스에 대한 참조를 vAA 레지스터에 저장합니다.</item>
+		<item>레지스터 vB 크기의 type_id 유형 새 배열을 생성하고 배열에 대한 참조를 레지스터 vA에 저장합니다.</item>
+		<item>type_id 유형의 새 데이터 배열을 생성하고 매개변수로 채웁니다(long/double 배열은 불가, 참조 유형은 허용). 새로 생성된 배열에 대한 참조는 이 명령어 바로 뒤에 오는 move-result-object 명령어를 통해 얻을 수 있습니다.</item>
+		<item>type_id 유형의 새 데이터 배열을 생성하고 가변 범위 매개변수로 채웁니다(long/double 배열은 불가, 참조 유형은 허용). 새로 생성된 배열에 대한 참조는 이 명령어 바로 뒤에 오는 move-result-object 명령어를 통해 얻을 수 있습니다.</item>
+		<item>vAA 레지스터가 참조하는 배열을 정적 데이터로 채웁니다. 데이터 위치는 현재 명령어의 위치와 오프셋의 합입니다.</item>
+		<item>예외 객체를 발생시킵니다. vAA 레지스터에는 예외 객체에 대한 참조가 들어 있습니다.</item>
+		<item>8비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
+		<item>16비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
+		<item>32비트 오프셋 위치로 무조건 분기(점프)합니다.</item>
+		<item>조건 상수가 연속적일 때 switch 문을 구현합니다. 명령어는 인덱스 테이블을 사용하며, 특정 case의 명령어 오프셋은 vAA 인덱스로 결정됩니다. vAA 인덱스가 테이블 범위를 벗어나면 다음 명령어로 실행을 계속합니다(default).</item>
+		<item>조건 상수가 불연속적(희소 테이블)일 때 switch 문을 구현합니다. 이 명령어는 각 상수에 대한 오프셋을 지정하는 테이블을 사용하며, 일치하는 항목이 없으면 다음 명령어를 실행합니다(default).</item>
+		<item>vBB와 vCC의 float(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 -1).\nvAA = (vBB > vCC) ? 1 : ((vBB == vCC) ? 0 : -1)</item>
+		<item>vBB와 vCC의 float(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 1).\nvAA = (vBB > vCC) ? 1 : ((vBB == vCC) ? 0 : -1)</item>
+		<item>vBB와 vCC의 double(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 -1).\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
+		<item>vBB와 vCC의 double(부동 소수점) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다(NaN일 경우 1).\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
+		<item>vBB와 vCC의 long(정수) 값을 비교하고 결과를 vAA 레지스터에 정수 값으로 저장합니다.\nvAA = ((vBB, vBB+1) > (vCC, vCC+1)) ? 1 : (((vBB, vBB+1) == (vCC, vCC+1)) ? 0 : -1)</item>
+		<item>vA == vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(eq는 Equal의 약어입니다.)</item>
+		<item>vA != vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(ne는 Not Equal의 약어입니다.)</item>
+		<item>vA &lt; vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(lt는 Less Than의 약어입니다.)</item>
+		<item>vA &lt;= vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(le는 Less Than or Equal의 약어입니다.)</item>
+		<item>vA > vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(gt는 Greater Than의 약어입니다.)</item>
+		<item>vA >= vB인 경우 지정된 레이블로 분기합니다. vA 및 vB에는 정수 값이 저장됩니다.\n(ge는 Greater Than or Equal의 약어입니다.)</item>
+		<item>vAA == 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(eqz는 Equal to Zero의 약어입니다.)</item>
+		<item>vAA != 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(nez는 Not Equal to Zero의 약어입니다.)</item>
+		<item>vAA &lt; 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(ltz는 Less Than Zero의 약어입니다.)</item>
+		<item>vAA &lt;= 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(lez는 Less Than or Equal to Zero의 약어입니다.)</item>
+		<item>vAA > 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(gtz는 Greater Than Zero의 약어입니다.)</item>
+		<item>vAA >= 0인 경우 지정된 레이블로 분기합니다. vAA에는 정수 값이 저장됩니다.\n(gez는 Greater Than or Equal to Zero의 약어입니다.)</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 int 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 double/long 값을 읽어 레지스터 쌍(vAA, vAA+1)에 저장합니다.\n(vAA, vAA+1) = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 객체 참조를 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 boolean 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 byte(정수) 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 char 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vBB가 참조하는 배열에서 vCC 인덱스의 short(정수) 값을 읽어 vAA 레지스터에 저장합니다.\nvAA = vBB[vCC]</item>
+		<item>vAA의 int 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = (vAA, vAA+1)</item>
+		<item>vAA의 객체 참조를 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>vAA의 boolean 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>vAA의 byte(정수) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>vAA의 char(문자) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>vAA의 short(정수) 값을 vBB가 참조하는 배열의 vCC 인덱스 요소에 저장합니다.\nvBB[vCC] = vAA</item>
+		<item>인스턴스 필드에서 int 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>인스턴스 필드에서 double/long 값을 읽어 레지스터 쌍(vA, vA+1)에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\n(vA, vA+1) = vB.필드</item>
+		<item>인스턴스 필드에서 객체 참조를 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>인스턴스 필드에서 boolean 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>인스턴스 필드에서 byte(정수) 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>인스턴스 필드에서 char 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>인스턴스 필드에서 short(정수) 값을 읽어 vA 레지스터에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvA = vB.필드</item>
+		<item>vA 레지스터의 int 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>레지스터 쌍(vA, vA+1)의 double/long 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = (vA, vA+1)</item>
+		<item>vA 레지스터의 객체 참조를 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>vA 레지스터의 boolean 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>vA 레지스터의 byte(정수) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>vA 레지스터의 char(문자) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>vA 레지스터의 short(정수) 값을 인스턴스 필드에 저장합니다. 이 필드를 포함하는 인스턴스에 대한 참조는 vB 레지스터에 있습니다.\nvB.필드 = vA</item>
+		<item>정적 필드에서 int 값을 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>정적 필드에서 double/long 값을 읽어 레지스터 쌍(vAA, vAA+1)에 저장합니다.</item>
+		<item>정적 필드에서 객체 참조를 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>정적 필드에서 boolean 값을 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>정적 필드에서 byte(정수) 값을 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>정적 필드에서 char 값을 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>정적 필드에서 short(정수) 값을 읽어 vAA 레지스터에 저장합니다.</item>
+		<item>vAA 레지스터의 int 값을 정적 필드에 저장합니다.</item>
+		<item>레지스터 쌍(vAA, vAA+1)의 double/long 값을 정적 필드에 저장합니다.</item>
+		<item>vAA 레지스터의 객체 참조를 정적 필드에 저장합니다.</item>
+		<item>vAA 레지스터의 boolean 값을 정적 필드에 저장합니다.</item>
+		<item>vAA 레지스터의 byte(정수) 값을 정적 필드에 저장합니다.</item>
+		<item>vAA 레지스터의 char 값을 정적 필드에 저장합니다.</item>
+		<item>vAA 레지스터의 short(정수) 값을 정적 필드에 저장합니다.</item>
+		<item>매개변수를 전달하여 가상 메서드를 호출(실행)합니다. 매개변수는 중괄호 안에 나열되며, 첫 번째 매개변수에는 호출된 메서드가 속한 인스턴스에 대한 참조가 포함되고 나머지 매개변수는 메서드에 전달됩니다.</item>
+		<item>상위 클래스에서 직접 가상 메서드를 호출(실행)합니다.</item>
+		<item>가상 메서드 디스패치 없이 직접 메서드(private, 생성자 등)를 호출(실행)합니다.</item>
+		<item>매개변수를 전달하여 정적 메서드를 호출(실행)합니다. 매개변수는 중괄호 안에 나열되며, 호출된 메서드가 속한 클래스는 중괄호 뒤에 표시됩니다.</item>
+		<item>매개변수를 전달하여 인터페이스 메서드를 호출(실행)합니다.</item>
+		<item>매개변수를 전달하여 가상 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
+		<item>상위 클래스에서 직접 가상 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
+		<item>가상 메서드 디스패치 없이 직접 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
+		<item>매개변수를 전달하여 정적 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
+		<item>매개변수를 전달하여 인터페이스 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다.</item>
+		<item>int 유형의 값에 대해 부호를 반전(vA = -vB)합니다.</item>
+		<item>int 유형의 값에 대해 비트 NOT(vA = ~vB)을 계산합니다.\nvA = ~vB</item>
+		<item>long(정수) 유형의 값에 대해 부호를 반전((vA, vA+1) = -(vB, vB+1))합니다.</item>
+		<item>long(정수) 유형의 값에 대해 비트 NOT((vA, vA+1) = ~(vB, vB+1))을 계산합니다.</item>
+		<item>float(부동 소수점) 값에 대해 부호를 반전(vA = -vB)합니다.</item>
+		<item>double(부동 소수점) 값에 대해 부호를 반전((vA, vA+1) = -(vB, vB+1))합니다.</item>
+		<item>vB의 int 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) vB</item>
+		<item>vB의 int 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) vB</item>
+		<item>vB의 int 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) vB</item>
+		<item>레지스터 쌍(vB, vB+1)의 long 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) (vB, vB+1)</item>
+		<item>레지스터 쌍(vB, vB+1)의 long 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) (vB, vB+1)</item>
+		<item>레지스터 쌍(vB, vB+1)의 long 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) (vB, vB+1)</item>
+		<item>vB의 float 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) vB</item>
+		<item>vB의 float 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) vB</item>
+		<item>vB의 float 값을 double로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (double) vB</item>
+		<item>레지스터 쌍(vB, vB+1)의 double 값을 int로 변환하여 vA 레지스터에 저장합니다.\nvA = (int) (vB, vB+1)</item>
+		<item>레지스터 쌍(vB, vB+1)의 double 값을 long으로 변환하여 레지스터 쌍(vA, vA+1)에 저장합니다.\n(vA, vA+1) = (long) (vB, vB+1)</item>
+		<item>레지스터 쌍(vB, vB+1)의 double 값을 float으로 변환하여 vA 레지스터에 저장합니다.\nvA = (float) (vB, vB+1)</item>
+		<item>vB의 int 값을 byte로 변환하여 vA 레지스터에 저장합니다.\nvA = (byte) vB</item>
+		<item>vB의 int 값을 char로 변환하여 vA 레지스터에 저장합니다.\nvA = (char) vB</item>
+		<item>vB의 int 값을 short로 변환하여 vA 레지스터에 저장합니다.\nvA = (short) vB</item>
+		<item>vBB + vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB + vCC</item>
+		<item>vBB - vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB - vCC</item>
+		<item>vBB * vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB * vCC</item>
+		<item>vBB / vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB / vCC</item>
+		<item>vBB % vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB % vCC</item>
+		<item>vBB &amp; vCC(비트 AND)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB &amp; vCC</item>
+		<item>vBB | vCC(비트 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB | vCC</item>
+		<item>vBB ^ vCC(배타적 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB ^ vCC</item>
+		<item>vBB를 vCC에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB &lt;&lt; vCC</item>
+		<item>vBB를 vCC에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >> vCC</item>
+		<item>vBB를 vCC에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >>> vCC</item>
+		<item>(vBB, vBB+1) + (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) + (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) - (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) - (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) * (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) * (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) / (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) / (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) % (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) % (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) &amp; (vCC, vCC+1)(비트 AND)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) &amp; (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) | (vCC, vCC+1)(비트 OR)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) | (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) ^ (vCC, vCC+1)(배타적 OR)를 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) ^ (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) &lt;&lt; vCC</item>
+		<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) >> vCC</item>
+		<item>(vBB, vBB+1)을 vCC에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 long입니다.\n(vAA, vAA+1) = (vBB, vBB+1) >>> vCC</item>
+		<item>vBB + vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB + vCC</item>
+		<item>vBB - vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB - vCC</item>
+		<item>vBB * vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB * vCC</item>
+		<item>vBB / vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB / vCC</item>
+		<item>vBB % vCC를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 float입니다.\nvAA = vBB % vCC</item>
+		<item>(vBB, vBB+1) + (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) + (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) - (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) - (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) * (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) * (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) / (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) / (vCC, vCC+1)</item>
+		<item>(vBB, vBB+1) % (vCC, vCC+1)을 계산하고 결과를 레지스터 쌍(vAA, vAA+1)에 저장합니다. 모든 값은 double입니다.\n(vAA, vAA+1) = (vBB, vBB+1) % (vCC, vCC+1)</item>
+		<item>vA + vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA + vB</item>
+		<item>vA - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA - vB</item>
+		<item>vA * vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA * vB</item>
+		<item>vA / vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA / vB</item>
+		<item>vA % vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA % vB</item>
+		<item>vA &amp; vB(비트 AND)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA &amp; vB</item>
+		<item>vA | vB(비트 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA | vB</item>
+		<item>vA ^ vB(배타적 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA ^ vB</item>
+		<item>vA를 vB에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA &lt;&lt; vB</item>
+		<item>vA를 vB에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA >> vB</item>
+		<item>vA를 vB에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vA >>> vB</item>
+		<item>(vA, vA+1) + (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) + (vB, vB+1)</item>
+		<item>(vA, vA+1) - (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) - (vB, vB+1)</item>
+		<item>(vA, vA+1) * (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) * (vB, vB+1)</item>
+		<item>(vA, vA+1) / (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) / (vB, vB+1)</item>
+		<item>(vA, vA+1) % (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) % (vB, vB+1)</item>
+		<item>(vA, vA+1) &amp; (vB, vB+1)(비트 AND)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) &amp; (vB, vB+1)</item>
+		<item>(vA, vA+1) | (vB, vB+1)(비트 OR)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) | (vB, vB+1)</item>
+		<item>(vA, vA+1) ^ (vB, vB+1)(배타적 OR)를 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) ^ (vB, vB+1)</item>
+		<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) &lt;&lt; vB</item>
+		<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) >> vB</item>
+		<item>(vA, vA+1)을 vB에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 long입니다.\n(vA, vA+1) = (vA, vA+1) >>> vB</item>
+		<item>vA + vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA + vB</item>
+		<item>vA - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA - vB</item>
+		<item>vA * vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA * vB</item>
+		<item>vA / vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA / vB</item>
+		<item>vA % vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 float입니다.\nvA = vA % vB</item>
+		<item>(vA, vA+1) + (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) + (vB, vB+1)</item>
+		<item>(vA, vA+1) - (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) - (vB, vB+1)</item>
+		<item>(vA, vA+1) * (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) * (vB, vB+1)</item>
+		<item>(vA, vA+1) / (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) / (vB, vB+1)</item>
+		<item>(vA, vA+1) % (vB, vB+1)을 계산하고 결과를 레지스터 쌍(vA, vA+1)에 저장합니다. 모든 값은 double입니다.\n(vA, vA+1) = (vA, vA+1) % (vB, vB+1)</item>
+		<item>vB + 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB + 0xFFFF</item>
+		<item>0xFFFF - vB를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = 0xFFFF - vB</item>
+		<item>vB * 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB * 0xFFFF</item>
+		<item>vB / 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB / 0xFFFF</item>
+		<item>vB % 0xFFFF를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB % 0xFFFF</item>
+		<item>vB &amp; 0xFFFF(비트 AND)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB &amp; 0xFFFF</item>
+		<item>vB | 0xFFFF(비트 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB | 0xFFFF</item>
+		<item>vB ^ 0xFFFF(배타적 OR)를 계산하고 결과를 vA 레지스터에 저장합니다. 모든 값은 int입니다.\nvA = vB ^ 0xFFFF</item>
+		<item>vBB + 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB + 0xFF</item>
+		<item>0xFF - vBB를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = 0xFF - vBB</item>
+		<item>vBB * 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB * 0xFF</item>
+		<item>vBB / 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB / 0xFF</item>
+		<item>vBB % 0xFF를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB % 0xFF</item>
+		<item>vBB &amp; 0xFF(비트 AND)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB &amp; 0xFF</item>
+		<item>vBB | 0xFF(비트 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB | 0xFF</item>
+		<item>vBB ^ 0xFF(배타적 OR)를 계산하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB ^ 0xFF</item>
+		<item>vBB를 0xFF에 지정된 비트 수만큼 왼쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB &lt;&lt; 0xFF</item>
+		<item>vBB를 0xFF에 지정된 비트 수만큼 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >> 0xFF</item>
+		<item>vBB를 0xFF에 지정된 비트 수만큼 부호 없이 오른쪽으로 시프트하고 결과를 vAA 레지스터에 저장합니다. 모든 값은 int입니다.\nvAA = vBB >>> 0xFF</item>
+		<item>매개변수를 전달하여 다형성 시그니처 메서드를 호출(실행)합니다. Dex 버전 038부터 지원됩니다.</item>
+		<item>매개변수를 전달하여 다형성 시그니처 메서드를 호출(실행)하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다. Dex 버전 038부터 지원됩니다.</item>
+		<item>매개변수를 전달하여 호출 사이트(invoke-custom)를 실행합니다. Dex 버전 038부터 지원됩니다.</item>
+		<item>매개변수를 전달하여 호출 사이트(invoke-custom)를 실행하되, 매개변수는 번호가 연속된 레지스터 범위에 순서대로 들어 있어야 합니다. Dex 버전 038부터 지원됩니다.</item>
+		<item>vAA 레지스터에 메서드 핸들(MethodHandle)에 대한 참조를 저장합니다. Dex 버전 039부터 지원됩니다.</item>
+		<item>vAA 레지스터에 메서드 프로토타입(MethodType)에 대한 참조를 저장합니다. Dex 버전 039부터 지원됩니다.</item>
+	</string-array>
+	<string-array name="years_or_days">
+		<item>년</item>
+		<item>일</item>
+	</string-array>
+	<string-array name="store_type">
+		<item>내장</item>
+		<item>사용자 지정</item>
+	</string-array>
+	<string-array name="jadx_sets">
+		<item>대체 모드</item>
+		<item>난독화 해제</item>
+		<item>유니코드 이스케이프</item>
+		<item>일관되지 않은 코드 표시</item>
+	</string-array>
+	<string-array name="copy_variants">
+		<item>이름 바꾸기</item>
+		<item>파일 이름만 변경</item>
+		<item>바꾸기</item>
+		<item>건너뛰기</item>
+	</string-array>
+	<string-array name="menu_pos">
+		<item>왼쪽</item>
+		<item>오른쪽</item>
+	</string-array>
+	<string-array name="checksum_names">
+		<item>모두 대문자</item>
+		<item>콜론으로 구분</item>
+	</string-array>
+	<string-array name="refresh_res">
+		<item>새 리소스 추가 (파일만 해당)</item>
+		<item>누락된 리소스 삭제</item>
+	</string-array>
+	<string-array name="sort">
+		<item>이름</item>
+		<item>이름 역순</item>
+		<item>유형</item>
+		<item>유형 역순</item>
+		<item>크기</item>
+		<item>크기 역순</item>
+		<item>시간</item>
+		<item>시간 역순</item>
+	</string-array>
+	<string-array name="color_var">
+		<item>HEX 색상</item>
+		<item>Smali 코드</item>
+		<item>A,R,G,B</item>
+	</string-array>
+	<string-array name="format">
+		<item>@string/jks</item>
+		<item>@string/pkcs12</item>
+		<item>@string/bks</item>
+		<item>@string/pk8</item>
+	</string-array>
+	<string-array name="resDecodeMode">
+		<item>디컴파일 안 함</item>
+		<item>주 디렉터리로 디컴파일</item>
+		<item>별도의 디렉터리로 디컴파일</item>
+		<item>패키지 병합 (실험적)</item>
+	</string-array>
+	<string-array name="converter_items">
+		<item>텍스트 &lt;-> Base64</item>
+		<item>텍스트 &lt;-> Unicode</item>
+		<item>텍스트 &lt;-> URL 인코딩</item>
+		<item>텍스트 &lt;-> MD5</item>
+		<item>텍스트 &lt;-> SHA-1</item>
+		<item>텍스트 &lt;-> SHA-224</item>
+		<item>텍스트 &lt;-> SHA-256</item>
+		<item>텍스트 &lt;-> SHA-384</item>
+		<item>텍스트 &lt;-> SHA-512</item>
+		<item>텍스트 &lt;-> 배열 (UTF-8)</item>
+		<item>텍스트 &lt;-> 배열 (UTF-16)</item>
+		<item>텍스트 &lt;-> 배열 (UTF-16LE)</item>
+		<item>텍스트 &lt;-> 배열 (UTF-16BE)</item>
+		<item>텍스트 &lt;-> 배열 (US-ASCII)</item>
+		<item>텍스트 &lt;-> 배열 (ISO-8859-1)</item>
+		<item>텍스트 &lt;-> 배열 (CP1251)</item>
+		<item>10진수 &lt;-> 2진수</item>
+		<item>10진수 &lt;-> 8진수</item>
+		<item>10진수 &lt;-> 16진수</item>
+		<item>10진수 &lt;-> 16진수 (0x0)</item>
+		<item>10진수 &lt;-> 16진수 (0x00000000)</item>
+		<item>부동 소수점 &lt;-> 2진수</item>
+		<item>부동 소수점 &lt;-> 8진수</item>
+		<item>부동 소수점 &lt;-> 16진수</item>
+		<item>부동 소수점 &lt;-> 16진수 (0x0)</item>
+		<item>부동 소수점 &lt;-> 16진수 (0x00000000)</item>
+		<item>색상 &lt;-> Smali</item>
+		<item>색상 &lt;-> 10진수</item>
+		<item>색상 &lt;-> A,R,G,B</item>
+		<item>날짜 &lt;-> 밀리초</item>
+		<item>날짜 &lt;-> 16진수</item>
+	</string-array>
+	<string-array name="installLocation">
+		<item>설정 안 함</item>
+		<item>자동</item>
+		<item>내부 전용</item>
+		<item>외부 우선</item>
+	</string-array>
+	<string-array name="xml_format_variants">
+		<item>기본값</item>
+		<item>Apktool</item>
+		<item>Android Studio</item>
+		<item>간단한 형식</item>
+	</string-array>
+	<string-array name="orientation_variants">
+		<item>기본값</item>
+		<item>가로</item>
+		<item>세로</item>
+	</string-array>
+	<string-array name="auto_save_variants">
+		<item>끄기</item>
+		<item>15초</item>
+		<item>30초</item>
+		<item>1분</item>
+		<item>5분</item>
+	</string-array>
+	<string-array name="to_vector_values">
+		<item>조정된 이미지 (낮은 품질)</item>
+		<item>고품질 이미지 (큰 크기)</item>
+		<item>SVG로 변환</item>
+	</string-array>
+	<string-array name="backup_values">
+		<item>설정</item>
+		<item>북마크</item>
+		<item>검색/바꾸기 기록</item>
+		<item>사전</item>
+	</string-array>
+	<string-array name="editor_themes">
+		<item>기본값</item>
+		<item>새 테마</item>
+	</string-array>
 </resources>
