@@ -825,6 +825,8 @@
 	<string name="rows_count_summary">Jumlah baris dalam nama file dan informasi dalam daftar file</string>
 	<string name="fix_quotes">Perbaiki kutipan dalam penerjemah</string>
 	<string name="fix_quotes_summary">Hapus tanda kutip jika seluruh string sudah sepenuhnya berada di dalam tanda kutip</string>
+	<string name="folders_color">Warna folder</string>
+	<string name="folders_color_summary">Pilih warna folder berdasarkan tema</string>
 	<string name="shell_run">Jalankan skrip</string>
 	<string name="shell_run_root">Jalankan skrip dengan akses root</string>
 	<string name="search_call">Temukan panggilan</string>
