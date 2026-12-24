@@ -1,0 +1,1139 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<resources>
+    <string name="app_name">Apktool M</string>
+    <string name="click_once_more">Naciśnij ponownie Wstecz, aby wyjść!</string>
+    <string name="click_once_more2">Naciśnij ponownie, aby zamknąć</string>
+    <string name="all_files_saved">Wszystkie pliki zostały zapisane!</string>
+    <string name="storage_error">Przyznaj aplikacji dostęp do pamięci!</string>
+    <string name="jks">Magazyn kluczy (JKS)</string>
+    <string name="pkcs12">Magazyn kluczy (PKCS12)</string>
+    <string name="bks">Magazyn kluczy (BKS)</string>
+    <string name="base64">Baza64: %s</string>
+    <string name="base64_sign">Baza64 podpisu: %s</string>
+    <string name="base64_cert">Baza64 certyfikatu: %s</string>
+    <string name="yes">Tak</string>
+    <string name="no">Nie</string>
+    <string name="ok">OK</string>
+    <string name="smali">smali</string>
+    <string name="cancel">Anuluj</string>
+    <string name="go_to">Przejdź do</string>
+    <string name="new_dict">Nowy słownik</string>
+    <string name="type">Typ: %s</string>
+    <string name="types">Typy</string>
+    <string name="mgithub">GitHub</string>
+    <string name="dex_is_full">Najprawdopodobniej została przekroczona dozwolona liczba metod lub pól w pliku DEX. 
+Przenieś część plików smali do innego folderu lub w razie potrzeby utwórz nowy.</string>
+    <string name="clear_history">Usunąć historię wyszukiwania?</string>
+    <string name="refresh_res">Odśwież zasoby</string>
+    <string name="added_res">Dodane zasoby: %d</string>
+    <string name="app_is_killed">System zakończył proces aplikacji działający w tle! 
+Dodaj aplikację do wyjątków optymalizacji baterii! 
+Więcej informacji znajdziesz na stronie: 
+https://dontkillmyapp.com</string>
+    <string name="close_cur">Zamknij</string>
+    <string name="close_others">Zamknij pozostałe</string>
+    <string name="close_all">Zamknij wszystkie</string>
+    <string name="open_files">Otwórz pliki</string>
+    <string name="close_files">Zamknij pliki</string>
+    <string name="list_files">Lista otwartych plików</string>
+    <string name="folder_menu">Menu folderu</string>
+    <string name="recent_files">Ostatnie pliki</string>
+    <string name="screen_orientation">Orientacja ekranu</string>
+    <string name="split_arch">Podziel według architektury</string>
+    <string name="sets_nf">Nie znaleziono zestawów bibliotek!</string>
+    <string name="enter_path">Wprowadź ścieżkę</string>
+    <string name="ultra_target_api">nie zmieniaj docelowego API</string>
+    <string name="dont_change">Nie zmieniaj</string>
+    <string name="error_try_again">Błąd, spróbuj ponownie</string>
+    <string name="miui_warn_title">Wykryto MIUI / HyperOS!</string>
+    <string name="miui_warn_message">Wygląda na to, że używasz MIUI /HyperOS! 
+Zalecam otwarcie opcji programisty i wyłączenie optymalizacji MIUI / HyperOS. 
+W przeciwnym razie mogą wystąpić problemy z działaniem aplikacji, błędy i awarie. 
+Nie zgłaszaj mi błędów programu, jeśli przeczytasz tę wiadomość i nie zastosujesz się do mojej rady!</string>
+    <string name="topmenu_toast">Teraz wiesz, że tu jest menu!</string>
+    <string name="add_media">Dodaj do galerii multimediów</string>
+    <string name="wait_bg">Poczekaj na zakończenie trwającego procesu!</string>
+    <string name="dummy_file">Zastąp atrapą</string>
+    <string name="extract_icon">Wyodrębnij ikonę</string>
+    <string name="comment">Komentarz</string>
+    <string name="cloning">Klonowanie</string>
+    <string name="cloning_result">Stara nazwa: %1$s 
+Nowa nazwa: %2$s 
+Czas trwania: %3$s</string>
+    <string name="originalf">Oryginał: %s</string>
+    <string name="soeditor">Edytor bibliotek</string>
+    <string name="packages">Pakiety zasobów</string>
+    <string name="package_info">%1$s (pkgId: %2$d, 
+łączna liczba zasobów: %3$d)</string>
+    <string name="package_info2">%1$s (pkgId: %2$d, 
+łączna liczba zasobów: %3$d, pakiet główny)</string>
+    <string name="file_changed">Plik został zmieniony, zapisać zmiany?</string>
+    <string name="so_prop">Plik: %1$s 
+Rozmiar: %2$s 
+Typ: %3$s 
+Łączna liczba wierszy: %4$s 
+Zmodyfikowane wiersze: %5$s</string>
+    <string name="so_info">Żeby edycja zakończyła się powodzeniem, długość wiersza przed edycją musi być taka sama jak po edycji. 
+Jeśli długości będą się różnić, takie wiersze zostaną podświetlone na czerwono. 
+Staraj się unikać edycji wierszy zawierających nietypowe znaki! 
+Nawet jeśli wszystkie warunki zostaną spełnione, nie ma 100% gwarancji, że biblioteka pozostanie sprawna po edycji. 
+Nie zapomnij o kopii!</string>
+    <string name="axml_prop">Plik: %1$s 
+Rozmiar: %2$s 
+Łączna liczba wierszy: %3$s 
+Zmodyfikowane wiersze: %4$s</string>
+    <string name="axml_info_ref">Identyfikator zasobu musi być zapisany w formacie szesnastkowym (HEX)! 
+Nie używaj ciągów znaków!</string>
+    <string name="axml_info_hex">Wartość musi być zapisana w formacie szesnastkowym (HEX)!</string>
+    <string name="base64_decode">Dekoduj Baza64</string>
+    <string name="accessibility_info">W systemie Android 13+ należy przyznać specjalne uprawnienie, aby włączyć usługę ułatwień dostępu. 
+W tym celu otwórz informacje o aplikacji w ustawieniach systemowych i w menu u góry (trzy kropki) przyznaj uprawnienie. 
+To menu może nie być widoczne, dopóki nie naciśniesz usługi ułatwień dostępu.</string>
+    <string name="total">Łącznie</string>
+    <string name="up">W górę</string>
+    <string name="down">W dół</string>
+    <string name="threads">Wątki</string>
+    <string name="select_rows">Zaznacz wiersze</string>
+    <string name="start">Początek</string>
+    <string name="end">Koniec</string>
+    <string name="framework">Framework</string>
+    <string name="syntax">Składnia</string>
+    <string name="mode">Tryb</string>
+    <string name="play_row">Odtwarzaj kolejno</string>
+    <string name="server_start">Uruchom serwer HTTP / WebDav</string>
+    <string name="local_server">Serwer lokalny</string>
+    <string name="server_label">Serwer HTTP / WebDav</string>
+    <string name="server_starting">Uruchamianie serwera...</string>
+    <string name="server_running">Serwer działa</string>
+    <string name="server_running_f">Uruchomiono serwer: %s</string>
+    <string name="server_already_running">Serwer jest już uruchomiony!</string>
+    <string name="server_stopped">Zatrzymano serwer</string>
+    <string name="stop">Zatrzymaj</string>
+    <string name="pathf">Ścieżka: %s</string>
+    <string name="random_sign">Podpisz losowym kluczem</string>
+    <string name="color_pipette">Pipeta kolorów</string>
+    <string name="pipette_info">Możesz zmienić skalę, wykonując gest uszczypnięcia wewnątrz lupy. 
+Precyzyjne dostosowanie odbywa się poprzez przesuwanie palca po lupie. 
+Krótkie naciśnięcie górnej połowy pierścienia kolorów kopiuje kolor, a długie zmienia format. 
+Krótkie naciśnięcie dolnej połowy pierścienia zamyka lupę, a długie resetuje powiększenie.</string>
+    <string name="permission_needle">W celu użycia z tej funkcji, należy przyznać uprawnienie!</string>
+    <string name="parameters">Parametry: %s</string>
+    <string name="resources_found">Łącznie znaleziono zasobów: %d</string>
+    <string name="storages_info">Informacje o pamięci</string>
+    <string name="storage_info">Łącznie %1$s. 
+Zajęte %2$s. 
+Wolne %3$s.</string>
+    <string name="exclude_path">Wyklucz z wyszukiwania</string>
+    <string name="comp_stats">Statystyki kompilacji</string>
+    <string name="comp_stats_info">Powodzenie: %1$s 
+Błąd: %2$s 
+Łącznie: %3$s</string>
+    <string name="base_not_def">Nie określono pliku bazowego, wybierz go ręcznie!</string>
+    <string name="base_not_found">Nie znaleziono pliku bazowego, zakończ!</string>
+    <string name="copy_sign">Skopiuj podpis</string>
+    <string name="embed_dp">Dodaj dostawcę</string>
+    <string name="embed_dp_info">Funkcja dodaje w aplikacji dostawcę dokumentu, który zapewnia dostęp do ukrytych danych aplikacji. 
+Foldery z ukrytymi danymi można otwierać za pomocą systemowej aplikacji Pliki lub menedżera plików obsługującego dostawców dokumentów. 
+Funkcja działa na Androidzie 5 i nowszych.</string>
+    <string name="libs_one_apk">Utwórz jeden APK z zaznaczonych</string>
+    <string name="disable_syntax">Wyłącz składnię</string>
+    <string name="disable_syntax_summary">Całkowicie wyłącz podświetlanie składni w edytorze</string>
+    <string name="dex_decompile_info">Ta opcja dekompiluje wszystkie pliki DEX znajdujące się w folderze głównym APK, pozostawiając pliki DEX w podfolderach bez zmian.</string>
+    <string name="dex_decompile_info2">Ta opcja dekompiluje wszystkie pliki DEX w APK, zarówno te znajdujące się w folderze głównym, jak i w podfolderach.</string>
+    <string name="delete_orig">Usuń oryginał</string>
+    <string name="compare_apk">Porównaj zawartość</string>
+    <string name="compare_apk_mod">Zmodyfikowane pliki</string>
+    <string name="compare_apk_unmod">Niezmodyfikowane pliki</string>
+    <string name="compare_apk_add">Dodane pliki</string>
+    <string name="compare_apk_del">Usunięte pliki</string>
+    <string name="compare_apk_mov">Przeniesione pliki</string>
+    <string name="compare_apk_mess">Porównaj zawartość %1$s z zawartością %2$s</string>
+    <string name="only_diff">Tylko różnice</string>
+    <string name="split_dex">Podziel DEX</string>
+    <string name="split_dex_label">Podział:</string>
+    <string name="split_dex_cnd">Liczba plików DEX:</string>
+    <string name="split_dex_cnm">Liczba metod lub pól:</string>
+    <string name="merge_dex">Scal DEX</string>
+    <string name="merge_dex_error">Nie można scalić plików, przekroczono dozwoloną liczbę metod lub pól!</string>
+    <string name="redistribute_dex">Rozdziel pliki DEX</string>
+    <string name="bg_proccess_notice">W tle działa proces. 
+Zamknięcie aplikacji może spowodować jego przerwanie! 
+Wyjść?</string>
+    <string name="protection">Zabezpieczenia</string>
+    <string name="protection_info">Wykryto oznaki zabezpieczenia APK: %s. 
+
+Pamiętaj, że wykrywanie odbywa się na podstawie pośrednich oznak, dlatego wynik może być błędny!</string>
+    <string name="main_pkg">pakiet główny</string>
+    <string name="styled">ciąg znaków z formatowaniem</string>
+    <string name="app_crashed">Wystąpił błąd w aplikacji! 
+Naciśnij, aby wyświetlić dziennik</string>
+    <string name="max_value">Maksymalna wartość</string>
+    <string name="sign_ver_info">Wersje podpisu dla wersji Androida: 
+
+v1 - pierwsza wersja podpisu, jedyna dostępna do Androida 7.0. 
+
+v2 - dodana w Androidzie 7.0. 
+
+Wersję podpisu należy dobrać na podstawie minimalnej / docelowej wymaganej wersji Androida dla aplikacji. 
+Jeśli wersja docelowa to 30+ (Android 11+), wymagany jest podpis v2. 
+
+Jeśli nie zaznaczysz pola wyboru Zapisz, wybrane schematy zostaną użyte tylko tym razem.</string>
+    <string name="sign_ver_info2">Wersje podpisu dla wersji Androida: 
+
+v1 – pierwsza wersja podpisu, jedyna dostępna do Androida 7.0. 
+v2 – dodana w Androidzie 7.0. 
+v3 – dodana w Androidzie 9.0. 
+v4 – dodana w Androidzie 11. 
+
+Wersję podpisu należy dobrać na podstawie minimalnej/docelowej wymaganej wersji Androida dla aplikacji. 
+Jeśli wersja docelowa to 30+ (Android 11+), wymagany jest podpis v2. 
+Podpisu v2 lub v3 należy używać razem z podpisem v4. 
+Wersja v4 jest obecnie używana bardzo rzadko. 
+
+Jeśli nie zaznaczysz pola wyboru Zapisz, wybrane schematy zostaną użyte tylko tym razem.</string>
+    <string name="ignore_indent">Ignoruj wcięcia</string>
+    <string name="file_nw">Nie można zapisać pliku!</string>
+    <string name="dexs_info">Informacje o DEX</string>
+    <string name="dex_limit_info">Maksymalna liczba metod / pól w DEX: %d</string>
+    <string name="hide">Ukryj</string>
+    <string name="program_closed">Aplikacja zostanie całkowicie zamknięta. 
+Kontynuować?</string>
+    <string name="remove_chars_info">Wprowadź znaki, które chcesz usunąć z nazwy.</string>
+    <string name="data_unchanged">Dane nie uległy zmianie</string>
+    <string name="unsupported_android">Nieobsługiwane w tej wersji Androida!</string>
+    <string name="reset_fab">Zresetować położenie pływającego przycisku?</string>
+    <string name="kill_sign">Usuń weryfikację podpisu</string>
+    <string name="kill_sign_rand">Losowa nazwa klasy</string>
+    <string name="kill_sign_rand_apk">Losowa nazwa pliku</string>
+    <string name="kill_sign_advanced">Ulepszona metoda</string>
+    <string name="kill_sign_installer">Podszywanie się pod nazwę instalatora</string>
+    <string name="kill_sign_orig">Dodaj oryginalny APK do sprawdzania integralności</string>
+    <string name="kill_sign_exists">Montowanie zostało już dodane</string>
+    <string name="kill_sign_by_orig">Pobierz podpis ze wskazanego oryginału</string>
+    <string name="kill_sign_notice">Aplikacja przetworzona za pomocą tej funkcji nie będzie działać na wersjach Androida starszych niż 5!</string>
+    <string name="kill_sign_ex_app">Nazwa klasy montowania</string>
+    <string name="kill_sign_ex_lib">Nazwa biblioteki SO montowania</string>
+    <string name="kill_sign_ex_inject">Nazwa oryginału wewnątrz APK</string>
+    <string name="kill_sign_ex_extract">Ścieżka oryginału podczas rozpakowywania</string>
+    <string name="kill_sign_ex_mode">Tryb zaawansowany</string>
+    <string name="kill_sign_old_mode">Tryb zwykły</string>
+    <string name="compare_text">Porównaj tekst</string>
+    <string name="diff_resources">Porównaj zasoby (aapt2)</string>
+    <string name="diff_resources2">Porównaj zasoby %2$s z zasobami %1$s</string>
+    <string name="dump_resources">Zrzut zasobów (aapt2)</string>
+    <string name="swap">Zamień</string>
+    <string name="build_smali">Kompilacja smali</string>
+    <string name="decode_smali">Dekompilacja smali</string>
+    <string name="others">Inne</string>
+    <string name="files_identical">Pliki są identyczne!</string>
+    <string name="delete_files_cm">Usuń pliki po kompresji</string>
+    <string name="dec_indent">Zmniejsz wcięcie</string>
+    <string name="inc_indent">Zwiększ wcięcie</string>
+    <string name="search_class">Wyszukaj klasę %s</string>
+    <string name="checksums_original">Zastąpienie sum kontrolnych sumami z oryginału</string>
+    <string name="clear">Wyczyść</string>
+    <string name="no_data">brak dostępnych danych</string>
+    <string name="monochrome">Monochromatyczny</string>
+    <string name="smali_help">Pomoc dotycząca smali</string>
+    <string name="go_back">Wróć do folderu nadrzędnego</string>
+    <string name="sort">Metoda sortowania</string>
+    <string name="sorting">Sortowanie</string>
+    <string name="sync_tabs">Synchronizuj karty</string>
+    <string name="new_file">Nowy plik</string>
+    <string name="new_dir">Nowy folder</string>
+    <string name="file">Plik</string>
+    <string name="dir">Folder</string>
+    <string name="filef">Plik: %s</string>
+    <string name="dirf">Folder: %s</string>
+    <string name="main_project">Ustaw jako projekt główny</string>
+    <string name="smali_snalysis">Analiza smali</string>
+    <string name="smali_snalysis_desc">Kanał analizy smali</string>
+    <string name="failed_open">Nie można otworzyć %s!</string>
+    <string name="filesc">pliki</string>
+    <string name="foldersc">foldery</string>
+    <string name="selected">zaznaczone</string>
+    <string name="total_filesc">Łączna liczba plików</string>
+    <string name="total_foldersc">Łączna liczba folderów</string>
+    <string name="properties">Właściwości</string>
+    <string name="modified">Ostatnia modyfikacja</string>
+    <string name="size_label">Rozmiar</string>
+    <string name="csize_label">Rozmiar po kompresji</string>
+    <string name="apk_size_label">Rozmiar APK</string>
+    <string name="close_project">Zamknij projekt</string>
+    <string name="failed_openset">Nie udało się otworzyć ustawień!</string>
+    <string name="linel">wiersz</string>
+    <string name="linef">wiersz %d</string>
+    <string name="confirmb">Skompilować projekt %s?</string>
+    <string name="make_home">Ustaw jako folder domowy</string>
+    <string name="check_hash">Sprawdź sumę kontrolną</string>
+    <string name="matches">Zgodne</string>
+    <string name="not_match">Niezgodne</string>
+    <string name="part_matches">Częściowo zgodneb</string>
+    <string name="name">Nazwa</string>
+    <string name="paste">Wklej</string>
+    <string name="value">Wartość</string>
+    <string name="background">Tło</string>
+    <string name="background_preview">Tło</string>
+    <string name="reload">Odśwież</string>
+    <string name="show">Pokaż</string>
+    <string name="converter">Konwerter</string>
+    <string name="data">Dane</string>
+    <string name="result">Wynik</string>
+    <string name="hash">Kod skrótu</string>
+    <string name="if_exists">Jeśli plik istnieje</string>
+    <string name="create_list">Utwórz listę</string>
+    <string name="folders_rec">foldery rekurencyjnie</string>
+    <string name="files_rec">pliki rekurencyjnie</string>
+    <string name="relative_path">ścieżka względna</string>
+    <string name="dir_suffix">przyrostek / dla folderów</string>
+    <string name="play">Odtwórz</string>
+    <string name="pause">Wstrzymaj</string>
+    <string name="player">Odtwarzacz</string>
+    <string name="installer">Instalator</string>
+    <string name="empty">Pusty</string>
+    <string name="only_here">Tylko tutaj</string>
+    <string name="convert_jks">Konwertuj do pk8+x509.pem</string>
+    <string name="import_jks">Importuj klucz podpisu</string>
+    <string name="internal">Pamięć wewnętrzna</string>
+    <string name="root_dir">Folder główny</string>
+    <string name="custom_size">Własny rozmiar</string>
+    <string name="custom_size_info">Końcowy rozmiar obrazu: %s. 
+
+Określ długość najdłuższego boku, proporcje zostaną zachowane automatycznie. 
+Nie zalecam ustawiania zbyt dużego rozmiaru.</string>
+    <string name="custom_size_info_vc">Określ długość najdłuższego boku, proporcje zostaną zachowane automatycznie. 
+Nie zalecam ustawiania zbyt dużego rozmiaru. 0 - automatycznie.</string>
+    <string name="fav_short">Ulub.</string>
+    <string name="fav_full">Ulubione</string>
+    <string name="fav_add">Dodaj do ulubionych</string>
+    <string name="file_is_changed">Plik %s został zmieniony na telefonie. 
+Wczytać go ponownie?</string>
+    <string name="set_enl">Wartość android:extractNativeLibs:</string>
+    <string name="copy_id">Kopiuj identyfikator</string>
+    <string name="ultra_zip">UltraZip</string>
+    <string name="mapp_name">Nazwa aplikacji</string>
+    <string name="edit">Edytuj</string>
+    <string name="ex_match">Dokładne dopasowanie</string>
+    <string name="lower_case">małe litery</string>
+    <string name="upper_case">WIELKIE LITERY</string>
+    <string name="server">Serwer</string>
+    <string name="strings_edit">Edytor</string>
+    <string name="methods_count">Liczba metod</string>
+    <string name="strings_count">Liczba ciągów znaków</string>
+    <string name="class_count">Liczba klas</string>
+    <string name="fields_count">Liczba pól</string>
+    <string name="types_count">Liczba typów</string>
+    <string name="protos_count">Liczba prototypów</string>
+    <string name="mime_type">Typ MIME</string>
+    <string name="pngquant">PngQuant</string>
+    <string name="mark_file">Oznacz plik</string>
+    <string name="create_logcat">Utwórz plik logcat</string>
+    <string name="aapts33_warn">Przygotuj się na to, że pliki dla SDK 33 mogą działać wolno i niestabilnie!</string>
+    <string name="aapt2_dens">Ustaw gęstość ekranu</string>
+    <string name="aapt2_configs">Ustaw konfiguracje</string>
+    <string name="label_den">Gęstość ekranu: %s</string>
+    <string name="label_config">Konfiguracja: %s</string>
+    <string name="label_libs">Zestawy bibliotek: %s</string>
+    <string name="aapt2_dens_info">Lista gęstości ekranu &lt;b&gt;oddzielonych przecinkami&lt;/b&gt;, dla których APK zostanie zoptymalizowany. 
+Wszystkie zasoby, które byłyby nieużywane na telefonach o podanych gęstościach, zostaną usunięte z APK.</string>
+    <string name="aapt2_configs_info">Lista konfiguracji do uwzględnienia, &lt;b&gt;oddzielonych przecinkami&lt;/b&gt;. 
+Domyślnie uwzględniane są wszystkie konfiguracje.</string>
+    <string name="aapt2_arch_info">Lista architektur, które mają pozostać w APK, &lt;b&gt;oddzielonych przecinkami&lt;/b&gt;. 
+Domyślnie uwzględniane są wszystkie architektury.</string>
+    <string name="accessibility_service_name">Bieżąca aktywność</string>
+    <string name="accessibility_service_description">Usługa pobierająca informacje o uruchomionych aktywnościach. 
+Usługa nie gromadzi żadnych danych osobowych.</string>
+    <string name="accessibility_service_toast">Aktywuj usługę Apktool M</string>
+    <string name="encript_notice">Po zaciemnieniu zasobów aplikacja może częściowo lub całkowicie przestać działać!</string>
+    <string name="res_added">Dodano zasób %s</string>
+    <string name="res_removed">Usunięto zasób %s</string>
+    <string name="files">Pliki</string>
+    <string name="apps">Aplikacje</string>
+    <string name="errors">Błędy</string>
+    <string name="apps_installed">Zainstalowane aplikacje</string>
+    <string name="apps_system">Aplikacje systemowe</string>
+    <string name="details">Szczegółowe informacje</string>
+    <string name="apps_installed_sum">Pokaż aplikacje użytkownika</string>
+    <string name="apps_system_sum">Pokaż aplikacje systemowe</string>
+    <string name="version_app">Nazwa wersji</string>
+    <string name="vcode_app">Kod wersji</string>
+    <string name="pname_app">Pakiet</string>
+    <string name="path_app">Ścieżka</string>
+    <string name="data_dir">Folder danych</string>
+    <string name="app_uid">Identyfikator użytkownika</string>
+    <string name="inst_ver">Zainstalowana wersja</string>
+    <string name="inst_date">Data instalacji</string>
+    <string name="inst_update">Ostatnia aktualizacja</string>
+    <string name="sign_match">Zgodność podpisów</string>
+    <string name="err_save">Błąd zapisu: %s</string>
+    <string name="launch_app">Uruchom</string>
+    <string name="launch_fail">Nie udało się uruchomić!</string>
+    <string name="install_success">Instalacja zakończona powodzeniem!
+Uruchomić tę aplikację?</string>
+    <string name="install_fail">Instalacja nie powiodła się! 
+Kod błędu: %d</string>
+    <string name="image_damage">Obraz jest uszkodzony!</string>
+    <string name="time_spent">Czas trwania: %s</string>
+    <string name="owner">Właściciel</string>
+    <string name="group">Grupa</string>
+    <string name="enc_res">Zaciemnij zasoby</string>
+    <string name="enc_success">Zasoby zostały zaciemnione, plik zapisano jako %s</string>
+    <string name="bookmarks">Zakładki</string>
+    <string name="bookmark_add">Dodaj do zakładek</string>
+    <string name="bookmark_remove">Usuń z zakładek</string>
+    <string name="name_filter">Filtr nazw</string>
+    <string name="api_version">Wersja API</string>
+    <string name="dex_version">Wersja DEX</string>
+    <string name="app_disabled">Aplikacja wyłączona</string>
+    <string name="option_enabled">Opcja %s jest włączona</string>
+    <string name="no_media">Utwórz plik .nomedia</string>
+    <string name="compare_sign">Porównaj podpis</string>
+    <string name="text">%1$s</string>
+    <string name="exit">Wyjdź</string>
+    <string name="save">Zapisz</string>
+    <string name="save_as">Zapisz jako...</string>
+    <string name="save_all">Zapisz wszystko</string>
+    <string name="undo">Cofnij</string>
+    <string name="redo">Ponów</string>
+    <string name="open">Otwórz</string>
+    <string name="open_in">Otwórz w...</string>
+    <string name="open_apk_mf">Otwórz APK</string>
+    <string name="sharing_file">Udostępnij...</string>
+    <string name="open_in_editor">Otwórz w edytorze</string>
+    <string name="view_content">Wyświetl zawartość</string>
+    <string name="edit_mode">Tryb edycji</string>
+    <string name="scan_mode">Tryb nawigacji</string>
+    <string name="translate_java">Przetłumacz na Java</string>
+    <string name="return_smali">Wróć do smali</string>
+    <string name="format">Wyrównaj kod</string>
+    <string name="find_next">Następny</string>
+    <string name="find_prev">Poprzedni</string>
+    <string name="find_all">Wszystkie</string>
+    <string name="find">Wyszukaj</string>
+    <string name="replace">Zamień</string>
+    <string name="replace_in_files">Zamień w plikach</string>
+    <string name="go_to_line">Przejdź do wiersza</string>
+    <string name="save_file">Zapisz plik</string>
+    <string name="save_file_msg">Niektóre pliki nie zostały zapisane. 
+Zapisać je?</string>
+    <string name="settings">Ustawienia</string>
+    <string name="build_dex">Zbuduj DEX</string>
+    <string name="decompile">Dekompiluj</string>
+    <string name="decompile_res">Dekompiluj zasoby</string>
+    <string name="decompile_dex">Dekompiluj classes*.dex</string>
+    <string name="decompile_all_dex">Dekompiluj wszystkie pliki *.dex</string>
+    <string name="decompile_multi_res">Dekompilowanie dodatkowych zasobów</string>
+    <string name="install">Zainstaluj</string>
+    <string name="install_session">Zainstaluj sesyjnie</string>
+    <string name="install_del">Usuń i zainstaluj</string>
+    <string name="install_sign">Podpisz i zainstaluj</string>
+    <string name="install_anyway">Zainstaluj mimo to</string>
+    <string name="split_install">Instalowanie...</string>
+    <string name="split_install_toast">Instalacja jest kontynuowana w tle</string>
+    <string name="verify">Zweryfikuj podpis</string>
+    <string name="translate">Tłumacz</string>
+    <string name="import_framework">Importuj jako framework</string>
+    <string name="import_system">Importuj z systemu</string>
+    <string name="for_miui">Dla MIUI / HyperOS</string>
+    <string name="for_others">Dla pozostałych</string>
+    <string name="sign">Podpisz</string>
+    <string name="rename">Zmień nazwę</string>
+    <string name="delete">Usuń</string>
+    <string name="send">Wyślij</string>
+    <string name="complete">Zakończono</string>
+    <string name="complete_msg">Zakończono, oryginały zapisano w %s</string>
+    <string name="complete_msg2">Zakończono, pliki zapisano w %s</string>
+    <string name="success">Udało się</string>
+    <string name="successf">Udało się: %s</string>
+    <string name="success_of">Pomyślnie wykonano %1$d z %2$d!</string>
+    <string name="copy">Kopiuj</string>
+    <string name="cut">Wytnij</string>
+    <string name="copy_tt">Kopiuj do innej karty</string>
+    <string name="move_tt">Przenieś do innej karty</string>
+    <string name="copying">Kopiowanie</string>
+    <string name="moving">Przenoszenie</string>
+    <string name="moving_file">Przenoszenie %s...</string>
+    <string name="copy_here">Skopiować %s tutaj?</string>
+    <string name="move_here">Przenieść %s tutaj?</string>
+    <string name="copy_tt_conf">Skopiować %s do innej karty?</string>
+    <string name="move_tt_conf">Przenieść %s do innej karty?</string>
+    <string name="file_not_found">Nie znaleziono pliku %s!</string>
+    <string name="copy_path">Kopiuj ścieżkę</string>
+    <string name="build_copy_file">Kopiowanie %1$s...</string>
+    <string name="jaxp_not_support">Do weryfikacji XML wymagane jest wsparcie JAXP 1.5</string>
+    <string name="report_error">Zgłoś ten problem twórcom APK Tool, aby go naprawili: 
+https://github.com/iBotPeaches/Apktool/issues/1728</string>
+    <string name="decoding_shared_library">Dekodowanie biblioteki współdzielonej %1$s. Identyfikator pakietu: %2$d</string>
+    <string name="unknown_skip_bytes">Wykryto nieznane dane. 
+Pomijanie: %d bajtów</string>
+    <string name="using_apktool">Używanie Apk Tool M %1$s w systemie %2$s</string>
+    <string name="build_run_title">Kompilowanie...</string>
+    <string name="sign_done">Podpisywanie zakończone, plik wynikowy: %1$s</string>
+    <string name="verify_v1_success">Weryfikacja podpisu v1 zakończona pomyślnie</string>
+    <string name="verify_v1_fail">Weryfikacja podpisu v1 nieudana</string>
+    <string name="verify_v2_success">Weryfikacja podpisu v2 zakończona pomyślnie</string>
+    <string name="verify_v2_fail">Weryfikacja podpisu v2 nieudana</string>
+    <string name="decode_run_title">Dekompilowanie...</string>
+    <string name="sign_run_title">Podpisywanie...</string>
+    <string name="not_sign">Nie podpisuj</string>
+    <string name="to_vector">Konwertuj na grafikę wektorową</string>
+    <string name="to_svg">Konwertuj na SVG</string>
+    <string name="to_xml">Konwertuj na XML</string>
+    <string name="to_png">Konwertuj na PNG</string>
+    <string name="to_archive">Do archiwum</string>
+    <string name="archive_mode">Poziom archiwizacji</string>
+    <string name="add_to_archive">Dodaj</string>
+    <string name="replace_to_archive">Zastąp</string>
+    <string name="skip_to_archive">Pomiń</string>
+    <string name="signature_scheme">Schemat podpisu: %s</string>
+    <string name="editor_prop_dialog">Nazwa: %1$s 
+Ścieżka: %2$s 
+Rozmiar: %3$s</string>
+    <string name="dex2jar">Dex2Jar</string>
+    <string name="jar2dex">Jar2Dex</string>
+    <string name="encoding">Kodowanie</string>
+    <string name="key_size">Rozmiar klucza:</string>
+    <string name="act_list">Lista aktywności</string>
+    <string name="create_shortcut">Utwórz skrót</string>
+    <string name="shortcut_exists">Skrót już istnieje</string>
+    <string name="lib_set">Zestawy bibliotek</string>
+    <string name="act_launch">Aktywność do uruchomienia</string>
+    <string name="verify_run_title">Weryfikowanie podpisu</string>
+    <string name="cert_no">Certyfikat nr %1$d %2$s</string>
+    <string name="cert_type">Typ certyfikatu: %s</string>
+    <string name="cert_version">Wersja certyfikatu: %d</string>
+    <string name="cert_sn">Numer seryjny: %s</string>
+    <string name="cert_owner">Właściciel certyfikatu: %s</string>
+    <string name="cert_issuer">Wydawca certyfikatu: %s</string>
+    <string name="cert_by_owner">Certyfikat własnoręcznie podpisany przez właściciela</string>
+    <string name="cert_validity">Ważność: od %1$s do %2$s</string>
+    <string name="sign_algorithm">Algorytm podpisu: %s</string>
+    <string name="hash_code">Kod skrótu: 0x%s</string>
+    <string name="sign_crc32">Suma kontrolna podpisu CRC 32: %s</string>
+    <string name="sign_md5">Skrót podpisu MD5: %s</string>
+    <string name="sign_sha1">Skrót podpisu SHA-1: %s</string>
+    <string name="sign_sha224">Skrót podpisu SHA-224: %s</string>
+    <string name="sign_sha256">Skrót podpisu SHA-256: %s</string>
+    <string name="sign_sha384">Skrót podpisu SHA-384: %s</string>
+    <string name="sign_sha512">Skrót podpisu SHA-512: %s</string>
+    <string name="sign_bits">Liczba bitów podpisu: %s</string>
+    <string name="public_key">Klucz publiczny: %s</string>
+    <string name="err_no_manifest">Pakiet %s nie zawiera manifestu!</string>
+    <string name="err_not_exists">%s nie istnieje lub nie można go odczytać!</string>
+    <string name="err_collect_failed">Nie udało się pobrać certyfikatów z %s, entryCerts ma wartość null!</string>
+    <string name="err_no_certs">Pakiet %1$s nie zawiera certyfikatów w elemencie %2$s!</string>
+    <string name="err_no_certs2">Pakiet nie zawiera certyfikatów, pomijanie!</string>
+    <string name="err_mismatched_certs">Pakiet zawiera niezgodne certyfikaty w elemencie %s, pomijanie!</string>
+    <string name="err_failed_read">Nie udało się odczytać %1$s w %2$s</string>
+    <string name="err_encex">Błąd kodowania: %s</string>
+    <string name="light_theme">Jasny motyw</string>
+    <string name="light_theme_summary">Wybierz jasny lub ciemny motyw interfejsu</string>
+    <string name="app_theme">Motyw aplikacji</string>
+    <string name="app_theme_summary">Wybierz schemat kolorów interfejsu</string>
+    <string name="output_directory">Folder wyjściowy</string>
+    <string name="set_as_output_directory">Ustaw jako folder wyjściowy</string>
+    <string name="output_directory_summary">Ustaw domyślny folder wyjściowy</string>
+    <string name="output_directory_not_extsts">Folder wyjściowy %1$s nie istnieje i nie można go utworzyć!</string>
+    <string name="output_directory_not_set">Najpierw ustaw folder wyjściowy!</string>
+    <string name="not_directory">%1$s nie jest folderem!</string>
+    <string name="compile_project">Kompiluj ten projekt</string>
+    <string name="no_open">Brak otwartych plików!</string>
+    <string name="copy_success">Skopiowano!</string>
+    <string name="deletion">Usuwanie %s</string>
+    <string name="extract">Wypakuj</string>
+    <string name="extraction">Wypakowywanie: %s</string>
+    <string name="error">Błąd</string>
+    <string name="errorf">Błąd: %s</string>
+    <string name="crash_log">Dziennik awarii</string>
+    <string name="import_scheme">Importuj jako schemat kolorów</string>
+    <string name="import_scheme_confirm">Zaimportować %s jako schemat kolorów edytora?</string>
+    <string name="to_apks">Konwertuj na *.apks</string>
+    <string name="total_repl">Łączna liczba zamian: %d</string>
+    <string name="whole_words">Całe słowa</string>
+    <string name="not_found">Nic nie znaleziono!</string>
+    <string name="compress_level">Poziom kompresji</string>
+    <string name="file_filter">Filtr plików</string>
+    <string name="file_filter_help">Użyj wzorców ścieżek i lub nazw plików, na przykład: 
+*.smali, */drawable*/*.xml, assets/*. 
+Nie używaj wyrażeń regularnych.</string>
+    <string name="backup">Kopia</string>
+    <string name="restore">Przywróć</string>
+    <string name="application">Aplikacja</string>
+    <string name="application_summary">Konfiguruj globalne ustawienia aplikacji.</string>
+    <string name="editor">Edytor</string>
+    <string name="editor_summary">Konfiguruj ustawienia edytora</string>
+    <string name="signature">Podpis</string>
+    <string name="signature_summary">Konfiguruj ustawienia podpisu.</string>
+    <string name="build_and_decode">Kompilowanie i dekodowanie</string>
+    <string name="build_and_decode_summary">Konfiguruj ustawienia kompilowania i dekodowania.</string>
+    <string name="font_size">Rozmiar czcionki edytora</string>
+    <string name="font_size_summary">Określ domyślny rozmiar czcionki edytora</string>
+    <string name="font_size_title">Rozmiar czcionki edytora:</string>
+    <string name="debug_mode">Ustaw plik APK jako debugowalny</string>
+    <string name="debug_mode_summary">Ustawia android:debuggable na true w skompilowanym manifeście pliku APK</string>
+    <string name="verbose_mode">Tryb szczegółowy</string>
+    <string name="verbose_mode_summary">Włącz tryb szczegółowy</string>
+    <string name="copyOriginalFiles">Zachowaj oryginał</string>
+    <string name="copyOriginalFiles_summary">Oryginalny podpis i manifest zostaną zachowane</string>
+    <string name="mBakdeb">Zapisuj informacje debugowania</string>
+    <string name="mBakdeb_summary">Zapisuj informacje debugowania (.local, .param, .line itd.)</string>
+    <string name="default_signature_file">Domyślny podpis</string>
+    <string name="custom_signature_file">Niestandardowy plik podpisu</string>
+    <string name="custom_signature_file_summary">Użyj niestandardowego pliku podpisu</string>
+    <string name="signature_file">Plik podpisu</string>
+    <string name="sel_signature_file">Wybierz plik podpisu</string>
+    <string name="signature_file_summary">Plik ustawień (plik pk8 lub keystore). 
+Jeśli jest to plik pk8, automatycznie zostanie wygenerowany plik x509.pem o tej samej nazwie 
+(na przykład testkey.pk8 odpowiada testkey.x509.pem)</string>
+    <string name="signature_file_missing">Nie znaleziono pliku podpisu %1$s, używanie domyślnego podpisu!</string>
+    <string name="signature_pass_not_set">Nie ustawiono hasła do magazynu kluczy, używany jest domyślny podpis!</string>
+    <string name="load_signature_file_fail">Nie można wczytać pliku podpisu %1$s.</string>
+    <string name="enter_password">Wprowadź hasło:</string>
+    <string name="about">Informacje</string>
+    <string name="about_summary">Informacje o autorze, przydatne linki</string>
+    <string name="overwrite_apk">Nadpisuj pliki</string>
+    <string name="overwrite_apk_summary">Nadpisuj pliki i foldery</string>
+    <string name="editor_wordwrap">Zawijanie wierszy</string>
+    <string name="editor_wordwrap_summary">Zawijaj wiersze w edytorze</string>
+    <string name="use_monospace_font">Czcionka o stałej szerokości</string>
+    <string name="use_monospace_font_summary">Użyj czcionki o stałej szerokości w edytorze</string>
+    <string name="keyboard_suggestions">Autouzupełnianie klawiatury</string>
+    <string name="keyboard_suggestions_summary">Wyświetlaj podpowiedzi klawiatury 
+(działa niestabilnie, niezalecane)</string>
+    <string name="LangTitle">Język</string>
+    <string name="LangDialogTitle">Wybierz język:</string>
+    <string name="LangSummary">Język aplikacji</string>
+    <string name="dirs_size">Rozmiar folderów</string>
+    <string name="dirs_size_summary">Wyświetlaj rozmiar folderów na liście</string>
+    <string name="date_format">Format daty</string>
+    <string name="date_format_summary">Wyświetlany format daty</string>
+    <string name="create_icon">Utwórz ikonę</string>
+    <string name="round_icons">Zaokrąglone ikony</string>
+    <string name="round_icons_summary">Zaokrąglone ikony eksploratora plików</string>
+    <string name="hidden_files">Ukryte pliki</string>
+    <string name="hidden_files_summary">Pokazuj ukryte pliki i foldery</string>
+    <string name="atod_set">Wszystko w folderze wyjściowym</string>
+    <string name="atod_set_summary">Dekompiluj wszystko do folderu wyjściowego</string>
+    <string name="show_errors">Pokazuj błędy</string>
+    <string name="show_errors_summary">Pokazuj błędy projektu</string>
+    <string name="auto_save">Autozapis</string>
+    <string name="auto_save_summary">Autozapis tekstu w edytorze</string>
+    <string name="auto_save_title">Autozapis:</string>
+    <string name="app_fontsz">Rozmiar czcionki</string>
+    <string name="app_fontsz_summary">Rozmiar czcionki aplikacji</string>
+    <string name="app_fontsz_title">Rozmiar czcionki:</string>
+    <string name="screen_on">Nie wyłączaj ekranu</string>
+    <string name="screen_on_summary">Utrzymuj ekran zawsze włączony</string>
+    <string name="editor_cs">Schemat kolorów</string>
+    <string name="editor_cs_summary">Schemat kolorów edytora</string>
+    <string name="use_aapt2">Użyj aapt2</string>
+    <string name="use_aapt2_summary">Użyj aapt2 do kompilowania</string>
+    <string name="check_install">Weryfikuj plik APK</string>
+    <string name="check_install_summary">Weryfikuj plik APK przed instalacją</string>
+    <string name="editor_non_printing">Znaki niedrukowalne</string>
+    <string name="editor_non_printing_summary">Pokazuj znaki niedrukowalne</string>
+    <string name="editor_quick_panel">Panel znaków</string>
+    <string name="editor_quick_panel_summary">Pokazuj panel szybkiego wstawiania znaków</string>
+    <string name="quick_panel_sym">Dostosuj panel</string>
+    <string name="quick_panel_sym_summary">Dostosuj znaki w panelu</string>
+    <string name="dont_work_aapt2">Ta funkcja nie działa z aapt2</string>
+    <string name="drawer_fullscreen">Pełnoekranowa lista plików</string>
+    <string name="drawer_fullscreen_summary">Menedżer plików będzie zajmował cały ekran</string>
+    <string name="rem_path">Zapamiętaj ścieżkę</string>
+    <string name="rem_path_summary">Zapamiętaj ścieżkę ostatniego folderu</string>
+    <string name="use_v1_sign">Podpis v1</string>
+    <string name="use_v1_sign_summary">Użyj schematu podpisu v1</string>
+    <string name="use_v2_sign">Podpis v2</string>
+    <string name="use_v2_sign_summary">Użyj schematu podpisu v2 (Android 7.0+)</string>
+    <string name="use_v3_sign">Podpis v3</string>
+    <string name="use_v3_sign_summary">Użyj schematu podpisu v3 (Android 9.0+)</string>
+    <string name="use_v4_sign">Podpis v4</string>
+    <string name="use_v4_sign_summary">Użyj schematu podpisu v4 (Android 11+)</string>
+    <string name="delete_build">Usuń folder build</string>
+    <string name="delete_build_summary">Usuń folder build po kompilacji</string>
+    <string name="fix_drawer">Przypięte pliki</string>
+    <string name="fix_drawer_summary">Nie zamykaj menedżera plików gestem przesunięcia</string>
+    <string name="dont_notify">Nie powiadamiaj, gdy aplikacja jest uruchomiona</string>
+    <string name="dont_notify_summary">Nie wyświetlaj powiadomienia, gdy aplikacja jest otwarta</string>
+    <string name="default_key">Domyślny klucz</string>
+    <string name="default_key_summary">Domyślny klucz podpisu</string>
+    <string name="update_freq">Częstotliwość sprawdzania aktualizacji</string>
+    <string name="update_freq_summary">Częstotliwość sprawdzania aktualizacji w dniach</string>
+    <string name="menu_position">Położenie menu</string>
+    <string name="menu_position_summary">Położenie menu kontekstowego plików</string>
+    <string name="share_type">Uwzględniaj typ pliku podczas wysyłania</string>
+    <string name="share_type_summary">Podczas wysyłania pliku do innej aplikacji jego typ będzie uwzględniany</string>
+    <string name="buffer_size">Rozmiar bufora</string>
+    <string name="buffer_size_summary">Rozmiar bufora bajtów w kilobajtach</string>
+    <string name="fast_scroll">Szybkie przewijanie</string>
+    <string name="fast_scroll_summary">Szybkie przewijanie w edytorze</string>
+    <string name="fast_scroll_summary2">Szybkie przewijanie list</string>
+    <string name="show_exit">Pokaż przycisk wyjścia</string>
+    <string name="show_exit_summary">Pokaż przycisk wyjścia na dolnym panelu</string>
+    <string name="show_line_numbers_summary">Pokaż numery wierszy</string>
+    <string name="fix_line_numbers">Popraw numery wierszy</string>
+    <string name="fix_line_numbers_summary">Popraw numery wierszy podczas przewijania</string>
+    <string name="scrollbar_left">Pasek przewijania po lewej</string>
+    <string name="scrollbar_left_summary">Pasek przewijania po lewej stronie list</string>
+    <string name="force_exit">Całkowicie zamknij</string>
+    <string name="force_exit_summary">Całkowicie zamykaj aplikację podczas wychodzenia</string>
+    <string name="v1_cert_name">Nazwy plików RSA / SF</string>
+    <string name="v1_cert_name_info">Dozwolone znaki to litery łacińskie A-Z, cyfry 0-9, łącznik - i znak podkreślenia _. 
+Wszystkie pozostałe znaki zostaną zastąpione znakiem podkreślenia.</string>
+    <string name="v1_cert_name_summary">Nazwy plików RSA / SF dla podpisu v1</string>
+    <string name="created_cert_name">Nazwa twórcy podpisu</string>
+    <string name="created_cert_name_summary">Nazwa twórcy podpisu w pliku SF</string>
+    <string name="checksum_format">Wyświetlanie sum kontrolnych</string>
+    <string name="checksum_format_summary">Format wyświetlania sum kontrolnych</string>
+    <string name="refreshing">Odświeżanie gestem</string>
+    <string name="refreshing_summary">Przeciągnij w dół, aby odświeżyć listę plików</string>
+    <string name="suffix">Przyrostek pliku APK</string>
+    <string name="suffix_summary">Przyrostek nazwy pliku wyjściowego</string>
+    <string name="perm_description">Opisy uprawnień</string>
+    <string name="perm_description_summary">Dodawaj opisy uprawnień do AndroidManifest.xml (jeśli są dostępne)</string>
+    <string name="description_type">Typ opisów</string>
+    <string name="mshort">Krótki</string>
+    <string name="mlong">Długi</string>
+    <string name="file_size">Rozmiar pliku</string>
+    <string name="file_size_summary">Format wyświetlania rozmiaru pliku</string>
+    <string name="editor_state">Pasek stanu</string>
+    <string name="editor_state_summary">Wiersz ze stanem kursora i kodowaniem</string>
+    <string name="editor_caps">Autowielkie litery</string>
+    <string name="editor_caps_summary">Autowpisywanie wielkich liter</string>
+    <string name="editor_xml_format">Formatowanie XML</string>
+    <string name="editor_xml_format_summary">Opcja formatowania XML służąca do wyrównywania kodu</string>
+    <string name="editor_magnifier">Lupa</string>
+    <string name="editor_magnifier_summary">Lupa podczas przesuwania kursora</string>
+    <string name="old_picker">Stary selektor kolorów</string>
+    <string name="old_picker_summary">Stare okno wyboru kolorów</string>
+    <string name="floating_button">Przycisk pływający</string>
+    <string name="floating_button_summary">Pokazuj przycisk ukrywania plików, gdy pliki są przypięte</string>
+    <string name="tooltips">Podpowiedzi w edytorze</string>
+    <string name="tooltips_summary">Podpowiedzi dla plików smali i xml</string>
+    <string name="keep_structure">Zachowaj strukturę folderów</string>
+    <string name="keep_structure_summary">Próbuj zachować oryginalną strukturę folderów, co jest przydatne w przypadku aplikacji systemowych</string>
+    <string name="keep_modified_time">Zachowaj czas modyfikacji</string>
+    <string name="keep_modified_time_summary">W miarę możliwości zachowuj czasy modyfikacji plików i folderów</string>
+    <string name="open_apk">Otwieraj pliki APK</string>
+    <string name="open_apk_summary">Otwieraj w aplikacji pliki APK z innych aplikacji</string>
+    <string name="imgs_backup">Zapisuj oryginalny obraz</string>
+    <string name="imgs_backup_summary">Zapisuj oryginalny obraz podczas przetwarzania za pomocą funkcji %1$s, %2$s, %3$s i %4$s</string>
+    <string name="drawer_width">Szerokość panelu</string>
+    <string name="drawer_width_summary">Szerokość panelu w procentach</string>
+    <string name="double_exit">Naciśnij dwukrotnie, aby wyjść</string>
+    <string name="double_exit_summary">Naciśnij dwukrotnie Wstecz, aby wyjść z aplikacji</string>
+    <string name="jadx_settings">Ustawienia JADX</string>
+    <string name="jadx_settings_summary">Ustawienia podglądu kodu Java</string>
+    <string name="trlangs_settings">Konfiguracja usług tłumaczeniowych</string>
+    <string name="trlangs_settings_summary">Wybór języków dla tłumaczy w sieci</string>
+    <string name="threads_count">Liczba wątków</string>
+    <string name="threads_count_summary">Liczba wątków dla procesów wielowątkowych</string>
+    <string name="disable_crashes">Wyłącz przechwytywanie błędów</string>
+    <string name="disable_crashes_summary">Nie przechwytuj awarii programu w przypadku wystąpienia błędu</string>
+    <string name="faq">Często zadawane pytania</string>
+    <string name="faq_summary">Pomoc dotycząca korzystania z aplikacji</string>
+    <string name="key_type">Typ klucza:</string>
+    <string name="key_path">Ścieżka klucza:</string>
+    <string name="cert_path">Ścieżka certyfikatu:</string>
+    <string name="key_alias">Alias:</string>
+    <string name="store_pass">Hasło magazynu kluczy:</string>
+    <string name="key_pass">Hasło klucza prywatnego:</string>
+    <string name="verify_cert_count">Liczba podpisów: %d.</string>
+    <string name="verify_success">Weryfikacja zakończona pomyślnie.</string>
+    <string name="verify_fail">Weryfikacja nieudana.</string>
+    <string name="verify_log_cert">%1$s Unikatowa nazwa wyróżniająca: %2$s.</string>
+    <string name="verify_log_keySize">%1$s Rozmiar klucza (bity): %2$s.</string>
+    <string name="verify_log_key_algorithm">%1$s Algorytm klucza: %2$s.</string>
+    <string name="verify_jar">Podpisujący JAR %1$s: %2$s</string>
+    <string name="date">Data ważności:</string>
+    <string name="vdate_info">Okres ważności musi być podany w latach!</string>
+    <string name="common_name">Nazwa pospolita:</string>
+    <string name="organization_unit">Jednostka organizacyjna:</string>
+    <string name="organization_name">Nazwa organizacji:</string>
+    <string name="locality_name">Miejscowość:</string>
+    <string name="state_name">Województwo:</string>
+    <string name="country">Kraj:</string>
+    <string name="gen_key_title">Utwórz plik klucza</string>
+    <string name="gen_key_summary">Naciśnij, aby utworzyć plik klucza.</string>
+    <string name="analysis_all_smali">Analizuj wszystkie pliki smali</string>
+    <string name="analysis_all_smali_summary">Analizuj wszystkie pliki smali podczas uruchamiania i ustawiania głównego projektu.</string>
+    <string name="create_and_use">Utwórz i użyj</string>
+    <string name="please_update_your_android">Zaktualizuj system Android do wersji 4.3 lub nowszej!</string>
+    <string name="mselect">Zaznacz</string>
+    <string name="mselect_all">Zaznacz wszystko</string>
+    <string name="mselect_inv">Odwróć zaznaczenie</string>
+    <string name="mselect_to">Zaznacz do tego miejsca</string>
+    <string name="mantisplit">Scalanie antysplit</string>
+    <string name="mmerge">Scal</string>
+    <string name="mprepare">Przygotowywanie...</string>
+    <string name="mbase_dir">Folder bazowy: %s</string>
+    <string name="mmerge_json">Scal pliki apktool.json</string>
+    <string name="mprocessing">Przetwarzanie folderu %s</string>
+    <string name="mprocessing_file">Przetwarzanie pliku %s</string>
+    <string name="mprocessing_error">Błąd przetwarzania %1$s, kod błędu %2$d</string>
+    <string name="mprocessed">Przetworzone pliki: %d</string>
+    <string name="mcleaning">Czyszczenie plików w %s</string>
+    <string name="mcleaning_manifest">Czyszczenie AndroidManifest.xml</string>
+    <string name="mextract_zip">Wypakuj tutaj</string>
+    <string name="mextract_zip_to">Wypakuj do %s</string>
+    <string name="mextract_zip_to2">Wypakuj do innej karty</string>
+    <string name="mplease_wait">Czekaj...</string>
+    <string name="split">Podziel</string>
+    <string name="mcompress">Kompresuj</string>
+    <string name="mcompression">Kompresja</string>
+    <string name="mupdate_pref">Aktualizacja aplikacji</string>
+    <string name="mupdate_pref_summary">Ustawienia aktualizacji</string>
+    <string name="mauto_update">Sprawdzaj aktualizacje</string>
+    <string name="mauto_update_summary">Sprawdzaj aktualizacje podczas uruchamiania</string>
+    <string name="mcheck_update">Sprawdź teraz</string>
+    <string name="mcheck_update_summary">Sprawdź dostępność aktualizacji</string>
+    <string name="mopen_site">Otwórz stronę</string>
+    <string name="mopen_site_summary">Otwórz stronę aktualizacji</string>
+    <string name="mupdate_notf">Masz najnowszą wersję!</string>
+    <string name="mupdate_error">Błąd sprawdzania aktualizacji! 
+Spróbuj później!</string>
+    <string name="mupdate_get">Zaktualizuj teraz</string>
+    <string name="mupdate_down">Pobierz</string>
+    <string name="mupdate_inbrowser">Otwórz w przeglądarce</string>
+    <string name="mupdate_message">&lt;b&gt;Nowa wersja:&lt;/b&gt; %1$s&lt;br&gt;&lt;br&gt; 
+&lt;b&gt;Data:&lt;/b&gt; %2$s&lt;br&gt;&lt;br&gt; 
+&lt;b&gt;Rozmiar:&lt;/b&gt; %3$s&lt;br&gt;&lt;br&gt; 
+&lt;b&gt;Lista zmian:&lt;/b&gt;&lt;br&gt; 
+%4$s</string>
+    <string name="down_started">Rozpoczęto pobieranie pliku</string>
+    <string name="mchanges">Lista zmian</string>
+    <string name="mchanges_summary">Zmiany w tej wersji</string>
+    <string name="mplugin_down">Pobierz wtyczkę</string>
+    <string name="mplugin_installed">Wtyczka UnAPKM jest zainstalowana</string>
+    <string name="mplugin_installed_summary">Naciśnij, aby usunąć wtyczkę</string>
+    <string name="mplugin_not_installed">Wtyczka UnAPKM nie jest zainstalowana</string>
+    <string name="mplugin_not_installed_summary">Naciśnij, aby pobrać wtyczkę</string>
+    <string name="aeplugin_installed">Wtyczka obsługi poprawek APKEditor jest zainstalowana</string>
+    <string name="aeplugin_not_installed">Wtyczka obsługi poprawek APKEditor nie jest zainstalowana</string>
+    <string name="mupdate_4pda">Wątek na 4pda.ru</string>
+    <string name="mupdate_4pda_summary">Wątek dyskusji o aplikacji</string>
+    <string name="mtool_repl">Zamiana narzędzi</string>
+    <string name="mtool_repl_summary">Zamiana aapt, aapt2</string>
+    <string name="build_notification">Powiadomienia</string>
+    <string name="build_notification_summary">Wysyłaj powiadomienie po zakończeniu kompilacji i dekompilacji</string>
+    <string name="ongoing_notification">Powiadomienie podczas pracy</string>
+    <string name="ongoing_notification_summary">Wyświetlaj powiadomienie podczas kompilacji i dekompilacji</string>
+    <string name="add_dummy">Dodaj APKTOOL_DUMMY</string>
+    <string name="add_dummy_summary">Dodawaj brakujące zasoby podczas dekompilacji</string>
+    <string name="apk_template">Szablon nazwy APK</string>
+    <string name="apk_template_summary">Szablon automatycznej zmiany nazw plików APK</string>
+    <string name="system_theme">Motyw systemu</string>
+    <string name="system_theme_summary">Autozmiana motywu w zależności od ustawień systemu</string>
+    <string name="ext_editor">Zewnętrzny edytor</string>
+    <string name="ext_editor_summary">Otwieraj pliki tekstowe w zewnętrznym edytorze</string>
+    <string name="help_templates">Szablony pomocnicze</string>
+    <string name="help_templates_text">W celu zastąpienia spacji w szablonach LABEL, DEFAULT_LABEL, VERSION, a także separatory w szablonach ARCH
+,DATE i TIME, na przykład znakiem podkreślenia _, użyj następującego formatu:
+
+{LABEL_}, {DEFAULT_LABEL_}, {VERSION_}, {ARCH_}, {DATE_}, {TIME_}.
+
+Wartość może być dowolna.</string>
+    <string name="scaling">Skalowanie</string>
+    <string name="scaling_summary">Skaluj dwoma palcami</string>
+    <string name="copy_with_ext">Kopiuj bez rozszerzenia</string>
+    <string name="copy_with_ext_summary">Kopiuj nazwę pliku bez rozszerzenia</string>
+    <string name="crowdin">Crowdin</string>
+    <string name="crowdin_summary">Pomóż przetłumaczyć APK Tool M na swój język</string>
+    <string name="man_frame">Zarządzanie frameworkami</string>
+    <string name="man_frame_summary">Zarządzanie zainstalowanymi frameworkami</string>
+    <string name="clear_preview">Usuń pamięć miniatur</string>
+    <string name="clear_preview_summary">Odstęp między czyszczeniem starych miniatur w dniach</string>
+    <string name="icons_outline">Obramowanie ikon</string>
+    <string name="icons_outline_summary">Dodawaj obramowanie miniatur na liście plików</string>
+    <string name="editor_colors">Kolory podświetlania</string>
+    <string name="editor_colors_summary">Podświetlaj kolory zapisane w formacie szesnastkowym w tekście</string>
+    <string name="add_nsc">Dodaj konfigurację zabezpieczeń sieci</string>
+    <string name="add_nsc_summary">Dodawaj ogólną, zezwalającą konfigurację zabezpieczeń sieci podczas kompilacji</string>
+    <string name="add_nsc_ex">Nie zmieniaj, jeśli już istnieje</string>
+    <string name="add_nsc_ex_summary">Nie zmieniaj już dodanej konfiguracji zabezpieczeń sieci</string>
+    <string name="dont_reset_cpb">Nie resetuj przycisku wklejania</string>
+    <string name="dont_reset_cpb_summary">Przycisk wklejania podczas kopiowania plików będzie resetowany tylko po długim naciśnięciu</string>
+    <string name="build_toout">Kompiluj do folderu wyjściowego</string>
+    <string name="build_toout_summary">Podczas kompilowania projektów pliki APK są zapisywane w folderze wyjściowym</string>
+    <string name="aicon_size">Rozmiar ikony adaptacyjnej</string>
+    <string name="aicon_size_summary">Rozmiar ikony adaptacyjnej lub wektorowej podczas szybkiej edycji</string>
+    <string name="github">Pliki do tłumaczenia</string>
+    <string name="github_summary">Zasoby do tłumaczenia aplikacji na GitHubie</string>
+    <string name="keep_broken">Zachowaj uszkodzone zasoby</string>
+    <string name="keep_broken_summary">Użyj tej opcji, jeśli podczas dekompilacji zasobów wystąpił błąd, ale nadal chcesz je zdekompilować, nawet z błędami</string>
+    <string name="editor_rem_tabs">Zapamiętaj otwarte pliki</string>
+    <string name="editor_rem_tabs_summary">Otwieraj ostatnio używane pliki w edytorze po uruchomieniu aplikacji</string>
+    <string name="editor_auto_search">Autootwieranie wyszukiwania</string>
+    <string name="editor_auto_search_summary">Otwieraj wyszukiwanie podczas otwierania plików z wyników wyszukiwania</string>
+    <string name="detect_protect">Sprawdzaj zabezpieczenia aplikacji</string>
+    <string name="detect_protect_summary">Próbuj wykrywać zabezpieczenia pliku apk w oknie szczegółów</string>
+    <string name="ds_display">Wyświetlanie daty i rozmiaru</string>
+    <string name="ds_display_summary">Kolejność wyświetlania daty i rozmiaru plików</string>
+    <string name="baksmali_registers">Użyj rejestrów zamiast lokalnych</string>
+    <string name="baksmali_registers_summary">Podczas dekompilacji do smali używaj rejestrów zamiast lokalnych</string>
+    <string name="old_search">Stary typ wyszukiwania</string>
+    <string name="old_search_summary">Stara opcja wyświetlania wyników wyszukiwania w plikach</string>
+    <string name="clear_split">Usuń ślady podziału</string>
+    <string name="clear_split_summary">Usuwaj ślady podziału z zasobów podczas dekompilacji</string>
+    <string name="try_merge_res">Spróbuj scalić pakiety</string>
+    <string name="try_merge_res_summary">Podczas kompilowania podzielonych pakietów spróbuj scalić dodatkowe pakiety zasobów z pakietem głównym</string>
+    <string name="ignore_crc">Ignoruj sumy CRC</string>
+    <string name="ignore_crc_summary">Ignoruj błędy CRC w plikach APK / ZIP podczas edycji</string>
+    <string name="custom_frame">Niestandardowy framework</string>
+    <string name="custom_frame_summary">Użyj frameworka zaimportowanego przez użytkownika zamiast wbudowanego</string>
+    <string name="custom_exts">Rozszerzenia plików tekstowych</string>
+    <string name="custom_exts_summary">Rozszerzenia plików rozpoznawanych przez aplikację jako tekst</string>
+    <string name="custom_exts_info">Podaj rozszerzenia oddzielone przecinkami: aaa, bbb, ccc</string>
+    <string name="remove_property">Usuń &lt;property&gt;</string>
+    <string name="remove_property_summary">Usuwaj znaczniki &lt;property&gt; z manifestu podczas dekompilacji</string>
+    <string name="save_sign_data">Zapisuj dane podpisów v2 i v3</string>
+    <string name="save_sign_data_summary">Zapisuj dane podpisu podczas operacji na plikach APK, jeśli wybrano opcję podpisu Nie podpisuj</string>
+    <string name="mapp_inLocation_summary">Pytaj o lokalizację instalacji aplikacji podczas instalowania przez sesję</string>
+    <string name="mapp_inLocation_info">W celu zainstalowania aplikacji w pamięci zewnętrznej, pamięć musi być zamontowana w trybie rozszerzenia pamięci wewnętrznej!</string>
+    <string name="sign_priority">Priorytet podpisu v1</string>
+    <string name="sign_priority_summary">Priorytet podpisu v1 podczas weryfikacji i pobierania danych podpisu</string>
+    <string name="hl_time">Czas podświetlania folderu</string>
+    <string name="hl_time_summary">Czas podświetlania folderu podczas powrotu, w milisekundach</string>
+    <string name="user_cache">Wybór folderu pamięci podręcznej</string>
+    <string name="user_cache_summary">Wybierz miejsce przechowywania folderu plików tymczasowych</string>
+    <string name="snowfall">Włącz opady śniegu</string>
+    <string name="snowfall_summary">Opady śniegu w aplikacji podczas świąt bożonarodzeniowych</string>
+    <string name="editor_indent">Rozmiar wcięcia</string>
+    <string name="editor_indent_summary">Rozmiar wcięcia podczas formatowania tekstu</string>
+    <string name="editor_auto_reload">Ponowne autowczytywanie zmienionych plików</string>
+    <string name="editor_auto_reload_summary">Nie pytaj o potwierdzenie, lecz od razu wczytuj plik ponownie, jeśli został zmodyfikowany przez inną aplikację</string>
+    <string name="install_options">Opcje instalacji</string>
+    <string name="install_options_summary">Wybór opcji instalacji pliku APK</string>
+    <string name="shell_cmd">Polecenie powłoki</string>
+    <string name="shell_cmd_summary">Powłoka do uruchamiania skryptów powłoki</string>
+    <string name="shell_cmd_root">Polecenie z uprawnieniami roota</string>
+    <string name="shell_cmd_root_summary">Polecenie do uruchamiania skryptów powłoki z uprawnieniami roota</string>
+    <string name="select_icon">Ikona aplikacji</string>
+    <string name="select_icon_summary">Wybierz ikonę aplikacji</string>
+    <string name="select_icon_info">Zmiana ikony wymaga zrestartowania aplikacji. 
+Kontynuować?</string>
+    <string name="rows_count">Liczba wierszy nazwy</string>
+    <string name="rows_count_summary">Liczba wierszy nazwy pliku i informacji na liście plików</string>
+    <string name="fix_quotes">Poprawiaj cudzysłowy w tłumaczu</string>
+    <string name="fix_quotes_summary">Usuwaj cudzysłowy, jeśli cały ciąg znaków jest nimi otoczony</string>
+    <string name="folders_color">Kolor folderów</string>
+    <string name="folders_color_summary">Wybierz kolory folderów na podstawie motywu</string>
+    <string name="shell_run">Uruchom skrypt</string>
+    <string name="shell_run_root">Uruchom skrypt z uprawnieniami roota</string>
+    <string name="search_call">Znajdź wywołania</string>
+    <string name="search_call_get">Znajdź wywołania get</string>
+    <string name="search_call_put">Znajdź wywołania put</string>
+    <string name="search_over">Znajdź nadpisania</string>
+    <string name="search_files">Wyszukaj pliki</string>
+    <string name="search_result">Wynik wyszukiwania</string>
+    <string name="search_hint">Wpisz tutaj tekst</string>
+    <string name="search_name">Według nazwy pliku</string>
+    <string name="search_text">Według zawartości pliku</string>
+    <string name="search_sen">Rozróżniaj wielkość liter</string>
+    <string name="search_rec">Wyszukiwanie rekurencyjne</string>
+    <string name="search_inres">W wynikach wyszukiwania</string>
+    <string name="search_reset">Resetuj</string>
+    <string name="search_regexp">Wyrażenia regularne</string>
+    <string name="search_sen2">Rozróżniaj wielkość liter</string>
+    <string name="search_loop">Powtarzaj wyszukiwanie</string>
+    <string name="both_options">Obie opcje</string>
+    <string name="minfo">Informacje</string>
+    <string name="mauto">Automatycznie</string>
+    <string name="permissions">Uprawnienia</string>
+    <string name="search_info">Wyszukiwanie zawartości odbywa się w plikach o następujących rozszerzeniach: %s. 
+Obsługiwane jest wyszukiwanie wielowierszowe.</string>
+    <string name="preview">Podgląd</string>
+    <string name="previewf">Podgląd %s</string>
+    <string name="completed_success">Operacja zakończona pomyślnie!</string>
+    <string name="completed_error">Operacja zakończona z błędami!</string>
+    <string name="to_unicode">Na Unicode</string>
+    <string name="from_unicode">Z Unicode</string>
+    <string name="list_methods">Lista metod</string>
+    <string name="list_strings">Ciągi znaków</string>
+    <string name="select_color">Wybierz kolor</string>
+    <string name="colors_editor">Edytor kolorów</string>
+    <string name="invert_color">Odwróć kolor</string>
+    <string name="copy_value">Kopiuj wartość</string>
+    <string name="mcolor_properties">Projekt: %1$s 
+Bieżący folder: %2$s 
+Rozmiar: %3$s 
+Łączna liczba kolorów: %4$s 
+Edytowane kolory: %5$s</string>
+    <string name="enter_man">Wprowadź ręcznie</string>
+    <string name="show_orig">Pokaż oryginał</string>
+    <string name="overcompress">Kompresuj ponownie wszystkie pliki</string>
+    <string name="qualicon">Ikona wysokiej jakości (większy rozmiar)</string>
+    <string name="reduceimg">Obraz zmniejszono do %1$d×%2$d, aby zaoszczędzić pamięć!</string>
+    <string name="reset_files">Zresetuj pliki</string>
+    <string name="reset_settings">Zresetuj ustawienia</string>
+    <string name="reset_remind">Zresetuj przypomnienia</string>
+    <string name="mapp_quickedit">Szybka edycja</string>
+    <string name="replace_adaptive">Zastąp ikonę adaptacyjną</string>
+    <string name="vector_icon">Ikona wektorowa</string>
+    <string name="adaptive_icon">Ikona adaptacyjna</string>
+    <string name="mapp_round_icon">Okrągła ikona</string>
+    <string name="mapp_icon">Ikona aplikacji</string>
+    <string name="mapp_label">Nazwa aplikacji</string>
+    <string name="mapp_pn">Nazwa pakietu</string>
+    <string name="mapp_vn">Nazwa wersji</string>
+    <string name="mapp_cn">Kod wersji</string>
+    <string name="mapp_inLocation">Lokalizacja instalacji</string>
+    <string name="mapp_minsdk">Minimalna wersja SDK</string>
+    <string name="mapp_targetsdk">Docelowa wersja SDK</string>
+    <string name="mapp_down_plugin">Pobrać wtyczkę do odszyfrowywania plików APKM?</string>
+    <string name="mapk_damage">Plik APK jest uszkodzony!</string>
+    <string name="mapk_nosign">Plik APK nie jest podpisany!</string>
+    <string name="mapk_sign_fail">Podpis pliku APK nie jest zgodny z podpisem zainstalowanej aplikacji!</string>
+    <string name="mapk_version_low">Wersja pliku APK (%1$s) jest niższa niż wersja zainstalowanej aplikacji (%2$s)!</string>
+    <string name="msplit_rm">Usuń android:isSplitRequired</string>
+    <string name="mdebug_rm">Usuń android:debuggable</string>
+    <string name="mtest_rm">Usuń android:testOnly</string>
+    <string name="msui_rm">Usuń android:sharedUserId</string>
+    <string name="madapt_tv">Dostosuj do Android TV</string>
+    <string name="mreset_app_files">Zresetować wszystkie pliki aplikacji: frameworki, aapt itd.? 
+Ustawienia nie zostaną zresetowane.</string>
+    <string name="mreset_app_settings">Zresetować wszystkie ustawienia aplikacji?</string>
+    <string name="mzipalign">Wyrównaj archiwum ZIP</string>
+    <string name="moptimize">Optymalizuj</string>
+    <string name="moptimize2">Optymalizuj (aapt2)</string>
+    <string name="moptimize_file">Optymalizacja: %s</string>
+    <string name="moptimize_hint">Nazwy lub wzorce nazw</string>
+    <string name="moptimize_info">Podaj nazwy plików lub wzorce nazw, których nie chcesz kompresować. 
+Każdą nazwę lub wzorzec wpisz w nowym wierszu. 
+Nie używaj wyrażeń regularnych.</string>
+    <string name="mshow_more_options">Więcej</string>
+    <string name="mtranslator">Tłumacz</string>
+    <string name="gplay">Sklep Google Play</string>
+    <string name="moriginal">Oryginał</string>
+    <string name="mtranslation">Tłumaczenie</string>
+    <string name="madd">Dodaj</string>
+    <string name="mtr_only_tr">Zapisuj tylko przetłumaczone ciągi znaków</string>
+    <string name="mtr_info">Jeśli zasób ciągu znaków już istnieje, zostanie nadpisany. 
+Jeśli taki folder nie istnieje, zostanie utworzony. 
+Nazwa folderu musi zaczynać się od values</string>
+    <string name="string_exists">Ciąg znaków o tej samej nazwie już istnieje!</string>
+    <string name="confirmation">Potwierdzenie</string>
+    <string name="mtr_confirmation">Usunąć %1$s / %2$s.xml?</string>
+    <string name="add_from">Dodaj z</string>
+    <string name="mtr_added">Dodano %d ciągów znaków!</string>
+    <string name="cp_name">Kopiuj nazwę</string>
+    <string name="mtr_auto">Tłumaczenie automatyczne</string>
+    <string name="mtr_slang">Język źródłowy</string>
+    <string name="mtr_tlang">Język docelowy</string>
+    <string name="mtr_skip_tr">Pomiń przetłumaczone wiersze</string>
+    <string name="mtr_fix_tr">Popraw tłumaczenie</string>
+    <string name="mtr_net_err">Błąd sieci</string>
+    <string name="mtr_line_num">Numery wierszy</string>
+    <string name="mtr_invalid_res">Nieprawidłowa odpowiedź serwera</string>
+    <string name="mtr_translating">Tłumaczenie: %1$d z %2$d...</string>
+    <string name="mtr_success_count">Pomyślnie przetłumaczono %d ciągów znaków</string>
+    <string name="mtr_properties">Projekt: %1$s 
+Łączna liczba lokalizacji: %2$s 
+Bieżąca lokalizacja: %3$s 
+Rozmiar: %4$s 
+Łączna liczba ciągów znaków: %5$s 
+Przetłumaczone ciągi znaków: %6$s</string>
+    <string name="mtr_service">Usługa tłumaczenia</string>
+    <string name="mtr_google">Google</string>
+    <string name="mtr_google_web">Google (wersja internetowa)</string>
+    <string name="mtr_bing">Bing</string>
+    <string name="mtr_yandex">Yandex</string>
+    <string name="mtr_deepl">DeepL</string>
+    <string name="mtr_deepl_warn">Zbyt wiele żądań. 
+Ten adres IP został tymczasowo zablokowany przez DeepL! 
+Poczekaj chwilę i spróbuj ponownie!</string>
+    <string name="mtr_deepl_key_warn">Wykorzystano limit żądań API DeepL dla tego klucza!</string>
+    <string name="mtr_deepl_key">Klucz API DeepL</string>
+    <string name="mtr_deepl_key_info">Jeśli masz klucz API, możesz go użyć. 
+Aplikacja będzie łączyć się z serwerem DeepL za pośrednictwem oficjalnego API.</string>
+    <string name="mtr_create">Utwórz</string>
+    <string name="mtr_hide_trans">Ukryj przetłumaczone</string>
+    <string name="mtr_create_dict">Utwórz słownik</string>
+    <string name="mtr_save_to_dict">Zapisz w słowniku</string>
+    <string name="mtr_add_dict">Dodaj słownik</string>
+    <string name="mtr_combine">Scal, jeśli istnieje</string>
+    <string name="mtr_unformatted">Ciąg znaków bez formatowania</string>
+    <string name="mtr_not_work">Tłumacz %s jest tymczasowo niedostępny!</string>
+    <string name="mtr_old_layout">Stary układ</string>
+    <string name="mtr_sure_continue">Tłumaczenie zostanie utracone, kontynuować?</string>
+    <string name="mtr_quantity">Liczba</string>
+    <string name="mtr_mark_trans">Oznacz jako przetłumaczone</string>
+    <string name="mtr_mark_trans_all">Oznacz wszystko jako przetłumaczone</string>
+    <string name="select_mod">Zaznacz zmodyfikowane</string>
+    <string name="task_cancel_sure">Anulować proces?</string>
+    <string name="mtr_del_array">Usuń tablicę</string>
+    <string name="mtr_sure">Na pewno?</string>
+    <string name="mtr_trans_smali">Tłumacz smali</string>
+    <string name="mtr_trans_xml">Tłumacz xml</string>
+    <string name="mtr_no_trans">Ten ciąg znaków nie wymaga tłumaczenia!</string>
+    <string name="mtr_first_notrans">Początkowo nieprzetłumaczone</string>
+    <string name="mtr_check_source">Sprawdzaj zgodność z językiem źródłowym</string>
+    <string name="mtr_check_source_info">Jeśli zostanie wybrany konkretny język źródłowy, aplikacja spróbuje sprawdzić zgodność ciągów znaków z tym językiem. 
+Ciągi w innych językach nie będą tłumaczone.</string>
+    <string name="attention">Uwaga!</string>
+    <string name="repeat">Powtórz</string>
+    <string name="down_for">Pobierz dla %s</string>
+    <string name="file_download">Pobieranie pliku: %s</string>
+    <string name="download_success">Plik %s został pomyślnie pobrany!</string>
+    <string name="load_binaries2">Musisz pobrać pliki aapt / aapt2! 
+Możesz pobrać je teraz lub zrobić to później w ustawieniach. 
+Do pobrania wymagane jest połączenie z internetem. 
+
+Pobrać teraz?</string>
+    <string name="load_binaries">Wbudowane pliki binarne aapt / aapt2 mogą nie być zgodne z tym systemem. 
+Możesz zaktualizować je teraz lub zrobić to później w ustawieniach. 
+Do pobrania wymagane jest połączenie z internetem. 
+
+Zaktualizować teraz?</string>
+    <string name="plugin_modif">Wtyczka UnAPKM jest podpisana cudzym podpisem. 
+Prawdopodobnie została zmodyfikowana. 
+Zdecydowanie zalecam usunięcie wtyczki i pobranie oryginalnego pliku ze strony twórcy. 
+Wybierając opcję Nie przypominaj, kontynuujesz korzystanie ze zmodyfikowanej wtyczki na własne ryzyko!</string>
+    <string name="not_remind">Nie przypominaj</string>
+    <string name="mpatcher">MPatcher</string>
+    <string name="mpatcher_down">Pobierz MPatcher</string>
+    <string name="mpatcher_run">Uruchom MPatcher</string>
+    <string name="mpatcher_down_summary">MPatcher — aplikacja do uruchamiania skryptów powłoki</string>
+    <string name="telegram">Telegram</string>
+    <string name="telegram_summary">Kanał Telegram z aktualizacjami</string>
+    <string name="report_descr">Opisz krótko czynności wykonane przed wystąpieniem błędu</string>
+    <string name="optimize_battery">Optymalizacja zużycia baterii</string>
+    <string name="optimization_notice">Żeby aplikacja działała w tle 
+(po zminimalizowaniu), zalecam dodanie jej do wyjątków optymalizacji baterii. 
+Aplikacja będzie działać w tle tylko wtedy, gdy zostanie uruchomiona ręcznie! 
+
+Zrobić to?</string>
+    <string name="heap_help">W celu naprawy błędu braku pamięci, zwiększ rozmiar pamięci sterty. 
+&lt;br&gt;&lt;br&gt;Do zwiększenia rozmiaru pamięci sterty &lt;b&gt;wymagane są uprawnienia roota&lt;/b&gt;!
+&lt;br&gt;&lt;br&gt;Otwórz plik &lt;b&gt;/system/build.prop&lt;/b&gt; i dodaj lub zmień w nim wiersz &lt;b&gt;dalvik.vm.heapsize = 512m 
+&lt;/b&gt; (512m oznacza rozmiar sterty w megabajtach).&lt;br&gt; 
+&lt;br&gt;&lt;small&gt;Operację tę można wykonać za pomocą APK Tool M tylko wtedy, gdy partycja /system zostanie ponownie zamontowana z uprawnieniami do zapisu. 
+W przeciwnym razie należy użyć innych narzędzi.&lt;br&gt; 
+&lt;br&gt;Czasami w pliku znajdują się dwa takie wiersze. 
+Jeden z nich należy usunąć.&lt;/small&gt;</string>
+    <string name="heap_memory">Pamięć sterty</string>
+    <string name="heap_info">Używana pamięć: %1$dMB. 
+Dostępna pamięć: %2$dMB. 
+Rozmiar sterty: %3$dMB.</string>
+    <string name="scoped_storage">Ograniczony dostęp do pamięci</string>
+    <string name="restore_set_dialog">Przywrócić ustawienia? 
+Bieżące ustawienia zostaną nadpisane!</string>
+    <string name="scoped_storage_title">Zmiany w Androidzie 11</string>
+    <string name="scoped_storage_msg">Android 11 wprowadza nowy sposób zarządzania plikami o nazwie Ograniczony dostęp do pamięci. 
+Wymagane jest przyznanie specjalnego uprawnienia!</string>
+    <string name="rename_help">{NAME} - oryginalna nazwa pliku bez rozszerzenia. 
+{EXT} - oryginalne rozszerzenie pliku. 
+{DATE} - data w formacie %1$s. 
+{TIME} - godzina w formacie %2$s. 
+{0} - numer rozpoczynający się od 0.</string>
+    <string name="license_agreement">Umowa licencyjna</string>
+    <string name="license_accept">Akceptuj</string>
+    <string name="license_refuse">Nie akceptuj</string>
+    <string name="send_log">Wyślij dziennik do twórcy</string>
+    <string name="patcher_select">Wybierz poprawkę</string>
+    <string name="patcher_select_error">To nie jest poprawka!</string>
+    <string name="patcher_project">Projekt: %s</string>
+    <string name="patcher_patch">Poprawka</string>
+    <string name="patcher_patchf">Poprawka: %s</string>
+    <string name="patcher_apk">APK: %s</string>
+</resources>
