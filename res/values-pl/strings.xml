@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8' ?>
+ <?xml version='1.0' encoding='utf-8' ?>
 <resources>
     <string name="app_name">Apktool M</string>
     <string name="click_once_more">Naciśnij ponownie Wstecz, aby wyjść!</string>
@@ -39,10 +39,10 @@ https://dontkillmyapp.com</string>
     <string name="folder_menu">Menu folderu</string>
     <string name="recent_files">Ostatnie pliki</string>
     <string name="screen_orientation">Orientacja ekranu</string>
-    <string name="split_arch">Podziel według architektury</string>
+    <string name="split_arch">Podział architektury</string>
     <string name="sets_nf">Nie znaleziono zestawów bibliotek!</string>
     <string name="enter_path">Wprowadź ścieżkę</string>
-    <string name="ultra_target_api">nie zmieniaj docelowego API</string>
+    <string name="ultra_target_api">Nie zmieniaj docelowego API</string>
     <string name="dont_change">Nie zmieniaj</string>
     <string name="error_try_again">Błąd, spróbuj ponownie</string>
     <string name="miui_warn_title">Wykryto MIUI / HyperOS!</string>
@@ -63,9 +63,9 @@ Czas trwania: %3$s</string>
     <string name="originalf">Oryginał: %s</string>
     <string name="soeditor">Edytor bibliotek</string>
     <string name="packages">Pakiety zasobów</string>
-    <string name="package_info">%1$s (pkgId: %2$d, 
+    <string name="package_info">%1$s (identyfikator pakietu: %2$d, 
 łączna liczba zasobów: %3$d)</string>
-    <string name="package_info2">%1$s (pkgId: %2$d, 
+    <string name="package_info2">%1$s (identyfikator pakietu: %2$d, 
 łączna liczba zasobów: %3$d, pakiet główny)</string>
     <string name="file_changed">Plik został zmieniony, zapisać zmiany?</string>
     <string name="so_prop">Plik: %1$s 
@@ -110,7 +110,7 @@ To menu może nie być widoczne, dopóki nie naciśniesz usługi ułatwień dost
     <string name="server_stopped">Zatrzymano serwer</string>
     <string name="stop">Zatrzymaj</string>
     <string name="pathf">Ścieżka: %s</string>
-    <string name="random_sign">Podpisz losowym kluczem</string>
+    <string name="random_sign">Podpisz losowo</string>
     <string name="color_pipette">Pipeta kolorów</string>
     <string name="pipette_info">Możesz zmienić skalę, wykonując gest uszczypnięcia wewnątrz lupy. 
 Precyzyjne dostosowanie odbywa się poprzez przesuwanie palca po lupie. 
@@ -149,7 +149,7 @@ Funkcja działa na Androidzie 5 i nowszych.</string>
     <string name="compare_apk_mov">Przeniesione pliki</string>
     <string name="compare_apk_mess">Porównaj zawartość %1$s z zawartością %2$s</string>
     <string name="only_diff">Tylko różnice</string>
-    <string name="split_dex">Podziel DEX</string>
+    <string name="split_dex">Podział DEX</string>
     <string name="split_dex_label">Podział:</string>
     <string name="split_dex_cnd">Liczba plików DEX:</string>
     <string name="split_dex_cnm">Liczba metod lub pól:</string>
@@ -202,7 +202,7 @@ Kontynuować?</string>
     <string name="data_unchanged">Dane nie uległy zmianie</string>
     <string name="unsupported_android">Nieobsługiwane w tej wersji Androida!</string>
     <string name="reset_fab">Zresetować położenie pływającego przycisku?</string>
-    <string name="kill_sign">Usuń weryfikację podpisu</string>
+    <string name="kill_sign">Usuń weryfikację</string>
     <string name="kill_sign_rand">Losowa nazwa klasy</string>
     <string name="kill_sign_rand_apk">Losowa nazwa pliku</string>
     <string name="kill_sign_advanced">Ulepszona metoda</string>
@@ -230,7 +230,7 @@ Kontynuować?</string>
     <string name="dec_indent">Zmniejsz wcięcie</string>
     <string name="inc_indent">Zwiększ wcięcie</string>
     <string name="search_class">Wyszukaj klasę %s</string>
-    <string name="checksums_original">Zastąpienie sum kontrolnych sumami z oryginału</string>
+    <string name="checksums_original">Zastąpywanie sum kontrolnych sumami z oryginału</string>
     <string name="clear">Wyczyść</string>
     <string name="no_data">brak dostępnych danych</string>
     <string name="monochrome">Monochromatyczny</string>
@@ -310,14 +310,14 @@ Nie zalecam ustawiania zbyt dużego rozmiaru. 0 - automatycznie.</string>
 Wczytać go ponownie?</string>
     <string name="set_enl">Wartość android:extractNativeLibs:</string>
     <string name="copy_id">Kopiuj identyfikator</string>
-    <string name="ultra_zip">UltraZip</string>
+    <string name="ultra_zip">Skompresuj</string>
     <string name="mapp_name">Nazwa aplikacji</string>
     <string name="edit">Edytuj</string>
     <string name="ex_match">Dokładne dopasowanie</string>
     <string name="lower_case">małe litery</string>
     <string name="upper_case">WIELKIE LITERY</string>
     <string name="server">Serwer</string>
-    <string name="strings_edit">Edytor</string>
+    <string name="strings_edit">Edytuj</string>
     <string name="methods_count">Liczba metod</string>
     <string name="strings_count">Liczba ciągów znaków</string>
     <string name="class_count">Liczba klas</string>
@@ -352,7 +352,7 @@ Usługa nie gromadzi żadnych danych osobowych.</string>
     <string name="errors">Błędy</string>
     <string name="apps_installed">Zainstalowane aplikacje</string>
     <string name="apps_system">Aplikacje systemowe</string>
-    <string name="details">Szczegółowe informacje</string>
+    <string name="details">Szczegóły</string>
     <string name="apps_installed_sum">Pokaż aplikacje użytkownika</string>
     <string name="apps_system_sum">Pokaż aplikacje systemowe</string>
     <string name="version_app">Nazwa wersji</string>
@@ -370,7 +370,7 @@ Usługa nie gromadzi żadnych danych osobowych.</string>
     <string name="launch_fail">Nie udało się uruchomić!</string>
     <string name="install_success">Instalacja zakończona powodzeniem!
 Uruchomić tę aplikację?</string>
-    <string name="install_fail">Instalacja nie powiodła się! 
+    <string name="install_fail">Instalacja nieudana! 
 Kod błędu: %d</string>
     <string name="image_damage">Obraz jest uszkodzony!</string>
     <string name="time_spent">Czas trwania: %s</string>
@@ -443,8 +443,8 @@ Zapisać je?</string>
     <string name="complete">Zakończono</string>
     <string name="complete_msg">Zakończono, oryginały zapisano w %s</string>
     <string name="complete_msg2">Zakończono, pliki zapisano w %s</string>
-    <string name="success">Udało się</string>
-    <string name="successf">Udało się: %s</string>
+    <string name="success">Sukces</string>
+    <string name="successf">Sukces: %s</string>
     <string name="success_of">Pomyślnie wykonano %1$d z %2$d!</string>
     <string name="copy">Kopiuj</string>
     <string name="cut">Wytnij</string>
@@ -763,7 +763,7 @@ Wszystkie pozostałe znaki zostaną zastąpione znakiem podkreślenia.</string>
     <string name="mselect_all">Zaznacz wszystko</string>
     <string name="mselect_inv">Odwróć zaznaczenie</string>
     <string name="mselect_to">Zaznacz do tego miejsca</string>
-    <string name="mantisplit">Scalanie antysplit</string>
+    <string name="mantisplit">Scal podziały</string>
     <string name="mmerge">Scal</string>
     <string name="mprepare">Przygotowywanie...</string>
     <string name="mbase_dir">Folder bazowy: %s</string>
@@ -778,7 +778,7 @@ Wszystkie pozostałe znaki zostaną zastąpione znakiem podkreślenia.</string>
     <string name="mextract_zip_to">Wypakuj do %s</string>
     <string name="mextract_zip_to2">Wypakuj do innej karty</string>
     <string name="mplease_wait">Czekaj...</string>
-    <string name="split">Podziel</string>
+    <string name="split">Podział</string>
     <string name="mcompress">Kompresuj</string>
     <string name="mcompression">Kompresja</string>
     <string name="mupdate_pref">Aktualizacja aplikacji</string>
@@ -993,7 +993,7 @@ Edytowane kolory: %5$s</string>
     <string name="mreset_app_files">Zresetować wszystkie pliki aplikacji: frameworki, aapt itd.? 
 Ustawienia nie zostaną zresetowane.</string>
     <string name="mreset_app_settings">Zresetować wszystkie ustawienia aplikacji?</string>
-    <string name="mzipalign">Wyrównaj archiwum ZIP</string>
+    <string name="mzipalign">Wyrównaj archiwum</string>
     <string name="moptimize">Optymalizuj</string>
     <string name="moptimize2">Optymalizuj (aapt2)</string>
     <string name="moptimize_file">Optymalizacja: %s</string>
