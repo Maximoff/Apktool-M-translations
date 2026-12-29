@@ -990,7 +990,6 @@
 	<string name="license_accept">Terima</string>
 	<string name="license_refuse">Jangan terima</string>
 	<string name="send_log">Kirim log ke pengembang</string>
-
 	<string name="patcher_select">Pilih tambalan</string>
 	<string name="patcher_select_error">Ini bukan tambalan!</string>
 	<string name="patcher_project">Proyek: \"%s\"</string>
